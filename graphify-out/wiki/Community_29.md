@@ -1,6 +1,6 @@
 # Community 29
 
-> 38 nodes · cohesion 0.10
+> 39 nodes · cohesion 0.10
 
 ## Key Concepts
 
@@ -29,33 +29,34 @@
 - **test_numeric_topic_rejected()** (3 connections) — `tests/lab/test_schema.py`
 - **test_script_cannot_escape_lab_dir()** (3 connections) — `tests/lab/test_schema.py`
 - **test_v1_file_validates_unchanged()** (3 connections) — `tests/lab/test_schema.py`
-- *... and 13 more nodes in this community*
+- *... and 14 more nodes in this community*
 
 ## Relationships
 
-- [Community 18](Community_18.md) (14 shared connections)
-- [Community 126](Community_126.md) (12 shared connections)
+- [Community 18](Community_18.md) (12 shared connections)
+- [Community 126](Community_126.md) (11 shared connections)
 - [Community 43](Community_43.md) (7 shared connections)
-- [Community 1](Community_1.md) (6 shared connections)
-- [Community 70](Community_70.md) (6 shared connections)
 - [Community 54](Community_54.md) (5 shared connections)
-- [Community 56](Community_56.md) (5 shared connections)
+- [Community 70](Community_70.md) (5 shared connections)
+- [Community 1](Community_1.md) (5 shared connections)
 - [Community 12](Community_12.md) (4 shared connections)
+- [Community 56](Community_56.md) (4 shared connections)
+- [Community 25](Community_25.md) (3 shared connections)
+- [Community 111](Community_111.md) (3 shared connections)
 - [Community 75](Community_75.md) (2 shared connections)
 - [Community 147](Community_147.md) (2 shared connections)
-- [Community 124](Community_124.md) (2 shared connections)
-- [Community 46](Community_46.md) (2 shared connections)
 
 ## Source Files
 
+- `docs/WORKFLOW.md`
 - `teach/lab/spec.py`
 - `tests/lab/test_schema.py`
 - `tests/test_lab_safety.py`
 
 ## Audit Trail
 
-- EXTRACTED: 146 (97%)
-- INFERRED: 4 (3%)
+- EXTRACTED: 147 (97%)
+- INFERRED: 5 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

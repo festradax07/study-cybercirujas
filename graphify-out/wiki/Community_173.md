@@ -1,39 +1,30 @@
 # Community 173
 
-> 11 nodes · cohesion 0.36
+> 7 nodes · cohesion 0.38
 
 ## Key Concepts
 
-- **GitHub** (14 connections) — `scripts/milestone_sync.py`
-- **main()** (13 connections) — `scripts/milestone_sync.py`
-- **.call()** (11 connections) — `scripts/milestone_sync.py`
-- **.paged()** (5 connections) — `scripts/milestone_sync.py`
-- **main()** (5 connections) — `scripts/release_notes.py`
-- **.issue()** (4 connections) — `scripts/milestone_sync.py`
-- **.milestones()** (4 connections) — `scripts/milestone_sync.py`
-- **summary()** (4 connections) — `scripts/milestone_sync.py`
-- **commit_subjects()** (4 connections) — `scripts/release_notes.py`
-- **merged_prs()** (4 connections) — `scripts/release_notes.py`
-- **.__init__()** (1 connections) — `scripts/milestone_sync.py`
+- **test_actions_pinned.py** (7 connections) — `tests/test_actions_pinned.py`
+- **unpinned()** (5 connections) — `tests/test_actions_pinned.py`
+- **ActionsPinnedTests** (3 connections) — `tests/test_actions_pinned.py`
+- **.test_a_tag_or_a_missing_comment_is_reported()** (2 connections) — `tests/test_actions_pinned.py`
+- **.test_every_action_is_pinned_by_sha_with_version_comment()** (2 connections) — `tests/test_actions_pinned.py`
+- **Path** (1 connections)
+- **Every third-party action in .github/ is pinned to a full commit SHA with a `#…** (1 connections) — `tests/test_actions_pinned.py`
 
 ## Relationships
 
-- [Community 62](Community_62.md) (15 shared connections)
-- [Community 14](Community_14.md) (9 shared connections)
-- [Community 89](Community_89.md) (2 shared connections)
-- [Community 69](Community_69.md) (1 shared connections)
-- [Community 101](Community_101.md) (1 shared connections)
-- [Community 70](Community_70.md) (1 shared connections)
+- [Community 43](Community_43.md) (3 shared connections)
+- [Community 31](Community_31.md) (2 shared connections)
 
 ## Source Files
 
-- `scripts/milestone_sync.py`
-- `scripts/release_notes.py`
+- `tests/test_actions_pinned.py`
 
 ## Audit Trail
 
-- EXTRACTED: 30 (61%)
-- INFERRED: 19 (39%)
+- EXTRACTED: 13 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

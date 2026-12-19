@@ -1,58 +1,62 @@
 # Community 26
 
-> 29 nodes · cohesion 0.16
+> 70 nodes · cohesion 0.05
 
 ## Key Concepts
 
 - **lab_fidelity.py** (42 connections) — `scripts/lab_fidelity.py`
+- **collections** (15 connections)
+- **test_images.py** (12 connections) — `tests/lab/test_images.py`
+- **ratelimit.py** (10 connections) — `teach/core/ratelimit.py`
 - **load_data()** (9 connections) — `scripts/lab_fidelity.py`
 - **cmd_check()** (8 connections) — `scripts/lab_fidelity.py`
 - **ensure_data()** (8 connections) — `scripts/lab_fidelity.py`
+- **norm()** (8 connections) — `scripts/lab_fidelity.py`
+- **Limiter** (7 connections) — `teach/core/ratelimit.py`
+- **build_index()** (7 connections) — `scripts/lab_fidelity.py`
 - **load_pins()** (7 connections) — `scripts/lab_fidelity.py`
+- **ClientIdentityTests** (6 connections) — `tests/test_catalog_cache_ratelimit.py`
 - **live_pin()** (6 connections) — `scripts/lab_fidelity.py`
 - **main()** (6 connections) — `scripts/lab_fidelity.py`
 - **ownership()** (6 connections) — `scripts/lab_fidelity.py`
+- **unattributed()** (6 connections) — `scripts/lab_fidelity.py`
+- **client_id()** (6 connections) — `teach/core/ratelimit.py`
+- **_Req** (5 connections) — `tests/test_catalog_cache_ratelimit.py`
 - **cmd_fetch()** (5 connections) — `scripts/lab_fidelity.py`
 - **cmd_ops()** (5 connections) — `scripts/lab_fidelity.py`
 - **cmd_pin()** (5 connections) — `scripts/lab_fidelity.py`
 - **git()** (5 connections) — `scripts/lab_fidelity.py`
+- **key_services()** (5 connections) — `scripts/lab_fidelity.py`
 - **load_index()** (5 connections) — `scripts/lab_fidelity.py`
-- **sha256()** (5 connections) — `scripts/lab_fidelity.py`
-- **fidelity_block()** (4 connections) — `scripts/lab_fidelity.py`
-- **namespace()** (4 connections) — `scripts/lab_fidelity.py`
-- **service_dir()** (4 connections) — `scripts/lab_fidelity.py`
-- **Path** (4 connections)
-- **fetch()** (3 connections) — `scripts/lab_fidelity.py`
-- **lab_files()** (3 connections) — `scripts/lab_fidelity.py`
-- **verdict()** (3 connections) — `scripts/lab_fidelity.py`
-- **with_fidelity()** (3 connections) — `scripts/lab_fidelity.py`
-- **gzip** (3 connections)
-- **parse_issue()** (2 connections) — `scripts/lab_fidelity.py`
-- **Download the pinned scores and the emulator's tree once; both are verified on…** (1 connections) — `scripts/lab_fidelity.py`
-- *... and 4 more nodes in this community*
+- **sdk_ids()** (5 connections) — `scripts/lab_fidelity.py`
+- *... and 45 more nodes in this community*
 
 ## Relationships
 
-- [Community 274](Community_274.md) (9 shared connections)
-- [Community 54](Community_54.md) (5 shared connections)
+- [Community 43](Community_43.md) (12 shared connections)
+- [Community 54](Community_54.md) (6 shared connections)
 - [Community 144](Community_144.md) (4 shared connections)
-- [Community 43](Community_43.md) (4 shared connections)
-- [Community 70](Community_70.md) (3 shared connections)
-- [Community 89](Community_89.md) (2 shared connections)
-- [Community 46](Community_46.md) (2 shared connections)
-- [Community 56](Community_56.md) (2 shared connections)
-- [Community 102](Community_102.md) (1 shared connections)
-- [Community 289](Community_289.md) (1 shared connections)
-- [Community 259](Community_259.md) (1 shared connections)
+- [Community 89](Community_89.md) (4 shared connections)
+- [Community 31](Community_31.md) (4 shared connections)
+- [Community 12](Community_12.md) (4 shared connections)
+- [Community 259](Community_259.md) (3 shared connections)
+- [Community 102](Community_102.md) (3 shared connections)
+- [Community 105](Community_105.md) (2 shared connections)
+- [Community 125](Community_125.md) (2 shared connections)
+- [Community 265](Community_265.md) (2 shared connections)
+- [Community 249](Community_249.md) (2 shared connections)
 
 ## Source Files
 
 - `scripts/lab_fidelity.py`
+- `teach/core/ratelimit.py`
+- `tests/lab/test_images.py`
+- `tests/test_catalog_cache_ratelimit.py`
 
 ## Audit Trail
 
-- EXTRACTED: 93 (96%)
-- INFERRED: 4 (4%)
+- EXTRACTED: 174 (97%)
+- INFERRED: 6 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

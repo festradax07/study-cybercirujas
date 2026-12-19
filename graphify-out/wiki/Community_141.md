@@ -1,36 +1,42 @@
 # Community 141
 
-> 10 nodes · cohesion 0.29
+> 8 nodes · cohesion 0.25
 
 ## Key Concepts
 
-- **check_curriculum_consistency.py** (9 connections) — `scripts/check_curriculum_consistency.py`
-- **check()** (8 connections) — `scripts/check_curriculum_consistency.py`
-- **main()** (5 connections) — `scripts/check_curriculum_consistency.py`
-- **key()** (4 connections) — `scripts/curriculum_citations.py`
-- **keys()** (4 connections) — `scripts/curriculum_citations.py`
-- **load_baseline()** (3 connections) — `scripts/check_curriculum_consistency.py`
-- **Path** (2 connections)
-- **CI gate (#220): the repo must say ONE thing about each cert's curriculum. No…** (1 connections) — `scripts/check_curriculum_consistency.py`
-- **(new offenders, stale baseline keys, all offenders).** (1 connections) — `scripts/check_curriculum_consistency.py`
-- **Identity of an offender for the baseline: the file, the text and which repeat…** (1 connections) — `scripts/curriculum_citations.py`
+- **7. The source chain** (8 connections) — `docs/PRINCIPLES.md`
+- **What you can contribute** (5 connections) — `CONTRIBUTING.md`
+- **fail()** (4 connections) — `tests/test_check_pr.py`
+- **Raising a topic's quality score** (3 connections) — `CONTRIBUTING.md`
+- **.test_an_api_error_is_reported_not_swallowed()** (2 connections) — `tests/test_check_pr.py`
+- **Provenance is mandatory** (2 connections) — `CONTRIBUTING.md`
+- **Quality score** (2 connections) — `docs/FAQ.md`
+- **No braindumps, no NDA material** (1 connections) — `CONTRIBUTING.md`
 
 ## Relationships
 
-- [Community 5](Community_5.md) (5 shared connections)
-- [Community 54](Community_54.md) (3 shared connections)
-- [Community 43](Community_43.md) (3 shared connections)
-- [Community 56](Community_56.md) (1 shared connections)
+- [Community 28](Community_28.md) (3 shared connections)
+- [Community 156](Community_156.md) (2 shared connections)
+- [Community 260](Community_260.md) (1 shared connections)
+- [Community 48](Community_48.md) (1 shared connections)
+- [Community 103](Community_103.md) (1 shared connections)
+- [Community 222](Community_222.md) (1 shared connections)
+- [Community 21](Community_21.md) (1 shared connections)
+- [Community 134](Community_134.md) (1 shared connections)
+- [Community 29](Community_29.md) (1 shared connections)
+- [Community 75](Community_75.md) (1 shared connections)
 
 ## Source Files
 
-- `scripts/check_curriculum_consistency.py`
-- `scripts/curriculum_citations.py`
+- `CONTRIBUTING.md`
+- `docs/FAQ.md`
+- `docs/PRINCIPLES.md`
+- `tests/test_check_pr.py`
 
 ## Audit Trail
 
-- EXTRACTED: 25 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 8 (40%)
+- INFERRED: 12 (60%)
 - AMBIGUOUS: 0 (0%)
 
 ---

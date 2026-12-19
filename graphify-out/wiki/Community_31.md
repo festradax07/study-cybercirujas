@@ -1,9 +1,10 @@
 # Community 31
 
-> 23 nodes · cohesion 0.14
+> 24 nodes · cohesion 0.15
 
 ## Key Concepts
 
+- **re** (135 connections)
 - **check_docs.py** (23 connections) — `scripts/check_docs.py`
 - **check_file()** (10 connections) — `scripts/check_docs.py`
 - **main()** (7 connections) — `scripts/check_docs.py`
@@ -30,13 +31,18 @@
 
 ## Relationships
 
-- [Community 46](Community_46.md) (6 shared connections)
-- [Community 144](Community_144.md) (4 shared connections)
-- [Community 89](Community_89.md) (2 shared connections)
-- [Community 54](Community_54.md) (2 shared connections)
-- [Community 55](Community_55.md) (2 shared connections)
-- [Community 43](Community_43.md) (2 shared connections)
-- [Community 72](Community_72.md) (1 shared connections)
+- [Community 43](Community_43.md) (8 shared connections)
+- [Community 144](Community_144.md) (7 shared connections)
+- [Community 249](Community_249.md) (7 shared connections)
+- [Community 74](Community_74.md) (7 shared connections)
+- [Community 54](Community_54.md) (6 shared connections)
+- [Community 14](Community_14.md) (6 shared connections)
+- [Community 259](Community_259.md) (4 shared connections)
+- [Community 135](Community_135.md) (4 shared connections)
+- [Community 62](Community_62.md) (4 shared connections)
+- [Community 26](Community_26.md) (4 shared connections)
+- [Community 157](Community_157.md) (4 shared connections)
+- [Community 46](Community_46.md) (4 shared connections)
 
 ## Source Files
 
@@ -44,7 +50,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 55 (100%)
+- EXTRACTED: 184 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

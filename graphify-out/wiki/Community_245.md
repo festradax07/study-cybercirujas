@@ -1,12 +1,11 @@
 # Community 245
 
-> 13 nodes · cohesion 0.21
+> 12 nodes · cohesion 0.23
 
 ## Key Concepts
 
 - **normalize()** (10 connections) — `scripts/curriculum_diff.py`
 - **diff()** (9 connections) — `scripts/curriculum_diff.py`
-- **_diff_run()** (5 connections) — `scripts/curriculum_diff.py`
 - **_match_domains()** (5 connections) — `scripts/curriculum_diff.py`
 - **_match_objectives()** (5 connections) — `scripts/curriculum_diff.py`
 - **similarity()** (5 connections) — `scripts/curriculum_diff.py`
@@ -22,10 +21,8 @@
 
 - [Community 57](Community_57.md) (9 shared connections)
 - [Community 105](Community_105.md) (3 shared connections)
-- [Community 135](Community_135.md) (2 shared connections)
-- [Community 170](Community_170.md) (1 shared connections)
-- [Community 55](Community_55.md) (1 shared connections)
-- [Community 46](Community_46.md) (1 shared connections)
+- [Community 135](Community_135.md) (1 shared connections)
+- [Community 31](Community_31.md) (1 shared connections)
 
 ## Source Files
 
@@ -33,8 +30,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 32 (97%)
-- INFERRED: 1 (3%)
+- EXTRACTED: 29 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

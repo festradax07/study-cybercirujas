@@ -1,13 +1,12 @@
 # Community 55
 
-> 21 nodes · cohesion 0.16
+> 20 nodes · cohesion 0.17
 
 ## Key Concepts
 
 - **search_topics()** (19 connections) — `teach/core/corpus.py`
 - **corpus.py** (17 connections) — `teach/core/corpus.py`
 - **SearchTests** (11 connections) — `tests/test_corpus.py`
-- **unicodedata** (7 connections)
 - **_fold()** (5 connections) — `teach/core/corpus.py`
 - **_terms()** (4 connections) — `teach/core/corpus.py`
 - **_informative()** (3 connections) — `teach/core/corpus.py`
@@ -28,17 +27,14 @@
 
 ## Relationships
 
-- [Community 69](Community_69.md) (6 shared connections)
+- [Community 69](Community_69.md) (4 shared connections)
 - [Community 255](Community_255.md) (3 shared connections)
+- [Community 43](Community_43.md) (3 shared connections)
+- [Community 135](Community_135.md) (2 shared connections)
 - [Community 125](Community_125.md) (2 shared connections)
-- [Community 46](Community_46.md) (2 shared connections)
-- [Community 43](Community_43.md) (2 shared connections)
+- [Community 138](Community_138.md) (2 shared connections)
 - [Community 31](Community_31.md) (2 shared connections)
-- [Community 275](Community_275.md) (1 shared connections)
 - [Community 10](Community_10.md) (1 shared connections)
-- [Community 245](Community_245.md) (1 shared connections)
-- [Community 54](Community_54.md) (1 shared connections)
-- [Community 57](Community_57.md) (1 shared connections)
 
 ## Source Files
 
@@ -47,7 +43,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 56 (100%)
+- EXTRACTED: 51 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

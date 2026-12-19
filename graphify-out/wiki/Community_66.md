@@ -5,12 +5,12 @@
 ## Key Concepts
 
 - **test_groundedness.py** (19 connections) — `tests/test_groundedness.py`
+- **copy** (8 connections)
 - **run()** (6 connections) — `tests/test_groundedness.py`
 - **Model** (4 connections) — `tests/test_groundedness.py`
 - **Determinism** (3 connections) — `tests/test_groundedness.py`
 - **NoModelUntilNeeded** (3 connections) — `tests/test_groundedness.py`
 - **overlap()** (3 connections) — `tests/test_groundedness.py`
-- **Sign your commits (DCO)** (3 connections) — `CONTRIBUTING.md`
 - **NoNetwork** (2 connections) — `tests/test_groundedness.py`
 - **Segmentation** (2 connections) — `tests/test_groundedness.py`
 - **WeightsPin** (2 connections) — `tests/test_groundedness.py`
@@ -30,23 +30,23 @@
 
 ## Relationships
 
-- [Community 43](Community_43.md) (5 shared connections)
+- [Community 43](Community_43.md) (7 shared connections)
 - [Community 144](Community_144.md) (2 shared connections)
+- [Community 3](Community_3.md) (2 shared connections)
+- [Community 165](Community_165.md) (2 shared connections)
+- [Community 103](Community_103.md) (1 shared connections)
 - [Community 34](Community_34.md) (1 shared connections)
-- [Community 165](Community_165.md) (1 shared connections)
-- [Community 70](Community_70.md) (1 shared connections)
-- [Community 48](Community_48.md) (1 shared connections)
-- [Community 32](Community_32.md) (1 shared connections)
+- [Community 89](Community_89.md) (1 shared connections)
+- [Community 74](Community_74.md) (1 shared connections)
 
 ## Source Files
 
-- `CONTRIBUTING.md`
 - `tests/test_groundedness.py`
 
 ## Audit Trail
 
-- EXTRACTED: 36 (92%)
-- INFERRED: 3 (8%)
+- EXTRACTED: 42 (95%)
+- INFERRED: 2 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

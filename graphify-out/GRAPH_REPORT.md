@@ -1,24 +1,24 @@
-# Graph Report - study-cybercirujas  (2026-11-18)
+# Graph Report - study-cybercirujas  (2026-12-19)
 
 ## Corpus Check
-- 297 files · ~389,943 words
+- 297 files · ~389,753 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 33 file(s) not represented in the graph (top: (none) 16, .log 12, .example 1)
 
 ## Summary
-- 4440 nodes · 8865 edges · 313 communities (191 shown, 122 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 298 edges (avg confidence: 0.92)
+- 4443 nodes · 8866 edges · 312 communities (180 shown, 132 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 296 edges (avg confidence: 0.91)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `374d50c0`
+- Built from commit: `3c751cb9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - teach/cli.py
 - lab/cli.py
-- test_api_404_paths.py
+- NotFoundTests
 - models_live.py
 - video.py
 - curriculum_citations.py
@@ -41,14 +41,14 @@
 - check_source_chain.py
 - FAQ.md
 - Verifying the material is true — design notes
-- ServerSmokeTests
+- lab/__init__.py
 - lab_fidelity.py
 - FixLine
 - sources
 - load
 - audit_compare.py
 - re
-- check_pr.py
+- main
 - DeterminismTests
 - check_groundedness.py
 - CheckLabelsTests
@@ -60,9 +60,9 @@
 - Project Root
 - fix_citation.py
 - The routine, start to finish
-- re
+- test_lockfile.py
 - Deploying study to Kubernetes with Helm
-- Contributing
+- pr_check.py
 - next_work.py
 - SourceChainTests
 - 1. The code graph (Graphify)
@@ -75,7 +75,7 @@
 - EnvScopeTests
 - check_syllabus.py
 - fix_corrupted_content.py
-- release_notes.py
+- check_pr.py
 - status_matrix.py
 - release-please-config.json
 - RejectsDamagedTranslations
@@ -86,7 +86,7 @@
 - test_kc_test.py
 - bot_loop_check.js
 - Extraction
-- translation_study.py
+- Agentic Tooling Study: Graphify + OpenWiki (+ LangSmith)
 - tracker.py
 - translation_source_sha256
 - ComprehensionTests
@@ -102,7 +102,7 @@
 - lab.md
 - translation.md
 - check_provenance.py
-- argparse
+- json
 - video.md
 - ExamVersionTests
 - clone_and_run.sh
@@ -116,7 +116,7 @@
 - good.md
 - PlanTests
 - datetime
-- json
+- is_bot_pr
 - ReadingsTests
 - tree_sha256
 - EndpointTests
@@ -138,7 +138,7 @@
 - quality_score.py
 - api.py
 - lab/cli.py
-- sitecustomize.py
+- StaleCycleTest
 - MainTests
 - ckad
 - _up_container
@@ -146,13 +146,13 @@
 - cks
 - ConfirmTests
 - GenerateLab
-- plan_cert
+- switch
 - OwnedTeardownTests
 - Automated review (Copilot)
-- commit
+- mcp_server.py
 - ReferencesTest
 - PureTests
-- check_curriculum_consistency.py
+- 7. The source chain
 - _split_answer
 - Window
 - subprocess
@@ -161,7 +161,7 @@
 - contract_problems
 - PathLanguageTests
 - ImageHardeningTests
-- test_check_pr.py
+- verify_workflow
 - CheckUpdatesDocTests
 - 1.1 Title
 - ScopeSectionTests
@@ -171,7 +171,7 @@
 - lint_content.py
 - pipeline.py
 - ExamVersionWiringTests
-- test_lint_content.py
+- Baseline
 - DockerWorkflowTests
 - DisclosureTests
 - _script_user
@@ -181,10 +181,10 @@
 - Content Status
 - 1-1-demo-linux-lab/background.sh
 - 1-1-demo-linux-lab/cleanup.sh
-- _extract_html
+- Roadmap — where this is and where it goes
 - default_spec
 - Check
-- GitHub
+- test_actions_pinned.py
 - 1-1-demo-linux-lab/verify.sh
 - 1-2-demo-kind-lab/background.sh
 - 1-2-demo-kind-lab/cleanup.sh
@@ -198,7 +198,7 @@
 - lpic-2-200.1.sh
 - killercoda/probe/k8s/intro.md
 - killercoda/probe/ubuntu/intro.md
-- publish_if_complete.py
+- HelmSecretTests
 - 1-1-demo-linux-lab/assets/break_fix.sh
 - 1-1-demo-linux-lab/finish.md
 - 1-1-demo-linux-lab/foreground.sh
@@ -224,7 +224,7 @@
 - Developers — use the API, run your own copy, build on it
 - Changelog
 - state
-- cite_checker
+- _guard_run
 - bot_stats.py
 - Guard
 - kubectl
@@ -237,7 +237,7 @@
 - _domain_markers
 - WorkflowTests
 - Rewrite
-- Extraction
+- _glob
 - HtmlExtraction
 - smoke.sh
 - Governance
@@ -254,7 +254,7 @@
 - LabUpTests
 - NEXT.md
 - ChartTests
-- _agent_completer
+- check_config.py
 - normalize
 - evidence/README.md
 - Upgrade plan: LPIC canonical objective pages
@@ -267,42 +267,42 @@
 - From issue to release
 - test_corpus.py
 - Client
-- Content Workflow
+- The loop
 - exam_version_changes
-- collections
+- argparse
 - CitedRunTests
 - EndpointTests
-- check_claims.py
+- _cli_env
 - RecordedGroundednessIsNotTrustedVerbatim
 - attach_readings
-- check_api_facts.py
+- time
 - CitationsHeadingTests
 - milestone_mismatch
-- check_sources.py
+- SnapshotDocumentTests
 - ReviewTests
-- pr_check.py
-- Using it, in detail
+- BelowTopicLevel
+- upgrade_specs
 - graded
-- verdict
-- norm
-- catalog.py
+- probe_tools
+- renamed_from
+- _BlockDumper
 - Killercoda is an export target, never the source
-- ocr_pdf.py
+- FrozenFromABeta
 - AuditAndWorkflowTests
-- .teach
-- scan
-- The loop
+- Prompts
+- _a_cert_with_video
+- [0.6.9](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.8...v0.6.9) (2026-11-13)
 - Data
-- Pull requests
+- disclosure
 - scope
-- gen_readme_table.py
+- WhereItRanTests
 - Pin
 - verify_runs
-- run_cert.py
-- test_smoke.py
-- QuotaProbeCommandTest
+- Broken
+- Extract
+- RepoPins
 - DeployDocTests
-- DcoMainTests
+- row
 - run_batch.py
 - Tree
 - [0.4.0](https://github.com/villadalmine/study-cybercirujas/compare/v0.3.0...v0.4.0) (2026-10-20)
@@ -314,11 +314,12 @@
 - [0.6.1](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.0...v0.6.1) (2026-10-26)
 - [0.6.4](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.3...v0.6.4) (2026-11-07)
 - From claude — 2026-08-11: seven LPI syllabi were the table of contents, not the objectives
-- test_issue_to_release_doc.py
+- LabelTableTests
 - [0.3.0](https://github.com/villadalmine/study-cybercirujas/compare/v0.2.0...v0.3.0) (2026-10-16)
 - [0.6.3](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.2...v0.6.3) (2026-10-27)
 - [0.6.8](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.7...v0.6.8) (2026-11-13)
-- [0.6.9](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.8...v0.6.9) (2026-11-13)
+- [0.6.11](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.10...v0.6.11) (2026-11-18)
+- Tree
 - unit
 - Evidence
 
@@ -343,41 +344,41 @@
   docs/upgrades/cks-1.37.md → scripts/check_graph.py
 - `Rules (from the code, not judgment)` --references--> `regenerate()`  [INFERRED]
   docs/upgrades/lpic-canonical-pages.md → scripts/check_graph.py
-- `Pull request lifecycle, in detail` --references--> `docs_impact()`  [INFERRED]
-  docs/HOW-IT-WORKS.md → scripts/check_pr.py
+- `2026-09-10` --references--> `survey()`  [INFERRED]
+  docs/HISTORY.md → scripts/check_versions.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (313 total, 122 thin omitted)
+## Communities (312 total, 132 thin omitted)
 
 ### Community 0 - "teach/cli.py"
 Cohesion: 0.08
 Nodes (24): command(), cert_add(), cert_generate(), cert_lab(), cert_list(), cert_readings(), cert_show(), cert_snapshot() (+16 more)
 
 ### Community 1 - "lab/cli.py"
-Cohesion: 0.10
-Nodes (26): Tests, docker_ok(), git_repo(), image_ok(), new_lab(), make(), run_cli(), test_all_curated_labs_pass_the_schema() (+18 more)
+Cohesion: 0.12
+Nodes (22): Tests, git_repo(), run_cli(), test_all_curated_labs_pass_the_schema(), test_curated_pilot_labs_are_strict_valid_and_verified(), test_from_repo_path_cannot_escape(), test_hint_and_list(), test_migrate_write_roundtrip() (+14 more)
 
 ### Community 3 - "models_live.py"
-Cohesion: 0.15
+Cohesion: 0.17
 Nodes (9): main(), annotate(), compare(), moved(), per_million(), AnnotateTests, catalogue(), CompareTests (+1 more)
 
 ### Community 4 - "video.py"
-Cohesion: 0.10
-Nodes (33): From claude — 2026-08-19: video renders failed 136 times overnight; root cause and fix, Video — Technical Debt, 2026-07-17, _ask_scenes(), _base_slide(), _cert_domains(), cert_media_dir(), _concat() (+25 more)
+Cohesion: 0.08
+Nodes (38): Video — Technical Debt, 2026-07-17, catalog_path(), load_models(), models_path(), root(), save_models(), _ask_scenes() (+30 more)
 
 ### Community 5 - "curriculum_citations.py"
-Cohesion: 0.12
-Nodes (15): Result for the LPIC canonical objective pages (2026-11-15), cited(), family(), files(), fix_line(), _mask(), offenders(), parts() (+7 more)
+Cohesion: 0.09
+Nodes (20): check(), load_baseline(), main(), cited(), family(), files(), fix_line(), key() (+12 more)
 
 ### Community 6 - "claims.py"
 Cohesion: 0.11
 Nodes (8): active(), claim(), is_claimed(), _path(), _try_lock(), _unlock(), ClaimTest, _try_claim()
 
 ### Community 7 - "generator.py"
-Cohesion: 0.12
-Nodes (18): Content generation, First, the thing that surprises everyone, _antigravity_completer(), complete(), generate_lab(), generate_topic(), GeneratorConfigError, _litellm_completer() (+10 more)
+Cohesion: 0.10
+Nodes (14): _agent_completer(), complete(), _antigravity_completer(), complete(), _dominant_model(), GeneratorConfigError, _litellm_completer(), complete() (+6 more)
 
 ### Community 8 - "scaffold"
 Cohesion: 0.20
@@ -388,8 +389,12 @@ Cohesion: 0.25
 Nodes (8): Caveats, fable-5 vs opus-5, within cgoa (2026-08-19), The 62% figure, and why it is not what it looks like, The headline: on every objective check, they tie, The same-topic head-to-head, which reverses the conclusion above, What this means for the choice, Where they differ: volume and shape, Which backend authors better material?
 
 ### Community 10 - "certs.py"
-Cohesion: 0.12
-Nodes (11): clear_topic_stale(), content_dir(), load(), md_path(), _read(), save(), scaffold(), set_topic_status() (+3 more)
+Cohesion: 0.11
+Nodes (20): Content generation, First, the thing that surprises everyone, clear_topic_stale(), content_dir(), load(), md_path(), _read(), save() (+12 more)
+
+### Community 11 - "SnapshotStatusTest"
+Cohesion: 0.21
+Nodes (3): _apply_snapshot_status(), _topic_identity(), SnapshotStatusTest
 
 ### Community 12 - "runner.py"
 Cohesion: 0.06
@@ -400,32 +405,32 @@ Cohesion: 0.13
 Nodes (5): _reusable(), check(), rules(), QualityFloorTest, QualityThresholdsTest
 
 ### Community 14 - "milestone_sync.py"
-Cohesion: 0.13
-Nodes (14): closing_issue_numbers(), git_lines(), is_release_pr(), links_an_issue(), pick_milestone(), plan_issue_closed(), plan_pr_merged(), plan_release() (+6 more)
+Cohesion: 0.07
+Nodes (31): closing_issue_numbers(), git_lines(), GitHub, is_release_pr(), links_an_issue(), main(), pick_milestone(), plan_issue_closed() (+23 more)
 
 ### Community 15 - "History"
-Cohesion: 0.09
-Nodes (24): 12e01a6 — Paths + Linux Foundation, 1d4bd14 — Multilingual + Deploy, 2026-07-11/12, 2026-07-19, 2026-07-27, 2026-07-28, 2026-07-29, 2026-08-03 (+16 more)
+Cohesion: 0.08
+Nodes (28): Agent guide: commands, content workflow and verification, Agent Idea Synchronization (docs/AGENTS_SYNC.md), Commands, Content Workflow, Pull requests from agents, Rules, 12e01a6 — Paths + Linux Foundation, 1d4bd14 — Multilingual + Deploy (+20 more)
 
 ### Community 16 - "Agent Synchronization & Idea Queue (docs/AGENTS_SYNC.md)"
 Cohesion: 0.05
 Nodes (39): Agent Synchronization & Idea Queue (docs/AGENTS_SYNC.md), Changed, do not redo, Checks that cost no quota — run them, they are free, Decisions left to the owner, not to us, Division of work — owner's call, 2026-08-07, Every commit is signed off (DCO), First: install the hook. It is the only rule that does not depend on you., Found while wiring this up, not caused by it: check_manifests fails (+31 more)
 
 ### Community 18 - "re"
-Cohesion: 0.07
-Nodes (31): cmd_test(), cert_names(), _env(), ExportError, _fence(), _footer(), load_envs(), natural() (+23 more)
+Cohesion: 0.08
+Nodes (26): cert_names(), _env(), ExportError, _fence(), _footer(), _run_line(), scenario(), select() (+18 more)
 
 ### Community 19 - "steer.py"
-Cohesion: 0.15
-Nodes (11): 2026-10-15, main(), _cert_block(), create_block(), main(), set_generation(), set_key(), show() (+3 more)
+Cohesion: 0.24
+Nodes (6): _cert_block(), create_block(), main(), set_generation(), set_key(), show()
 
 ### Community 20 - "Syllabus Coverage Tests"
 Cohesion: 0.17
 Nodes (3): objective_ids(), _reject_unreadable_syllabus(), SyllabusCoverageTests
 
 ### Community 21 - "_verify_translation"
-Cohesion: 0.08
-Nodes (21): Agent guide: commands, content workflow and verification, Agent Idea Synchronization (docs/AGENTS_SYNC.md), Commands, Content Workflow, Pull requests from agents, Rules, Verification: what is proven, and what is only assumed, 2026-08-04 (+13 more)
+Cohesion: 0.12
+Nodes (14): 2026-08-04, Can a cheap model do the translation step?, Caveat, Method, Recommendation, Results, Three bugs this study found in our own checks, Translating is not the same deliverable as authoring (+6 more)
 
 ### Community 22 - "check_source_chain.py"
 Cohesion: 0.31
@@ -439,41 +444,49 @@ Nodes (3): Code of Conduct, How to use it, The charter
 Cohesion: 0.20
 Nodes (10): A funnel, cheapest layer first, Honest limits, Layer 0 — what exists (free, deterministic), Layer 1 — a structured fact base, no RAG at all (free, deterministic), Layer 2 — retrieval over a bounded corpus (cheap, one-off indexing), Layer 3 — adversarial judging (costs quota, sample only), The design mistake to avoid, The gap, precisely (+2 more)
 
+### Community 25 - "lab/__init__.py"
+Cohesion: 0.11
+Nodes (10): provable_labs(), natural(), has_fix_verb(), test_every_tested_lab_has_a_way_to_be_proven(), test_human_tested_entries_match_the_evidence_file(), test_killercoda_jobs_never_fail_a_pr_and_name_no_lab(), test_labs_with_a_fix_verb_or_a_fix_file_are_provable(), test_the_mirror_gate_needs_a_recorded_proof_for_the_current_lab_hash() (+2 more)
+
 ### Community 26 - "lab_fidelity.py"
-Cohesion: 0.16
-Nodes (21): cmd_check(), cmd_fetch(), cmd_ops(), cmd_pin(), ensure_data(), fetch(), fidelity_block(), git() (+13 more)
+Cohesion: 0.05
+Nodes (35): build_index(), cmd_check(), cmd_fetch(), cmd_ops(), cmd_pin(), ensure_data(), fetch(), fidelity_block() (+27 more)
 
 ### Community 27 - "FixLine"
 Cohesion: 0.07
 Nodes (8): Edit, entry(), FixLine, Gate, Guard, strict(), Unpublished, Window
 
 ### Community 28 - "sources"
-Cohesion: 0.16
-Nodes (6): Build, Check, Main, Repo, RepoPins, sources()
+Cohesion: 0.20
+Nodes (5): Build, Check, Main, Repo, sources()
 
 ### Community 29 - "load"
 Cohesion: 0.10
-Nodes (23): derived_from(), infer_contract(), load(), load_schema(), migrate(), normalize(), schema_errors(), _verb_present() (+15 more)
+Nodes (24): 2. Generate, derived_from(), infer_contract(), load(), load_schema(), migrate(), normalize(), schema_errors() (+16 more)
 
 ### Community 30 - "audit_compare.py"
 Cohesion: 0.09
 Nodes (11): compare(), criterion_ids(), DuplicateAuditor, has_proposal(), load_results(), main(), priority(), valid_score() (+3 more)
 
 ### Community 31 - "re"
-Cohesion: 0.14
+Cohesion: 0.15
 Nodes (13): absolute_url_problems(), anchors(), check_file(), generated_checks(), main(), make_targets(), personal_name_problems(), personal_names() (+5 more)
 
-### Community 32 - "check_pr.py"
-Cohesion: 0.06
-Nodes (34): base_texts(), changed_files(), check(), cited_runs(), code_lines_changed(), commits_of(), dco(), declared() (+26 more)
+### Community 32 - "main"
+Cohesion: 0.16
+Nodes (12): changed_files(), check(), cited_runs(), code_lines_changed(), declared_scope(), head_catalog(), main(), material_dirs() (+4 more)
 
 ### Community 34 - "check_groundedness.py"
 Cohesion: 0.05
-Nodes (28): best_windows(), changed(), check_topic(), cited(), claims(), download(), fetch(), file_sha() (+20 more)
+Nodes (30): best_windows(), changed(), check_topic(), cited(), claims(), download(), fetch(), file_sha() (+22 more)
 
 ### Community 37 - "probe_models.py"
 Cohesion: 0.14
-Nodes (11): ask(), ask_retrying(), catalogue_state(), main(), material(), _price(), probe_one(), probe_tools() (+3 more)
+Nodes (11): catalogue_state(), main(), off_switch(), _price(), probe_one(), reasoning_mandatory(), rejects_reasoning(), tally() (+3 more)
+
+### Community 40 - "CheckPrTests"
+Cohesion: 0.05
+Nodes (4): CheckPrTests, commit(), DcoMainTests, DcoTests
 
 ### Community 44 - "fix_citation.py"
 Cohesion: 0.22
@@ -483,17 +496,17 @@ Nodes (10): current_links(), fix(), main(), _meta(), plan(), _read(), replace_ur
 Cohesion: 0.12
 Nodes (17): 1. The container registry (the one that actually fills), 2. Rejected generation output (`.rejected/`), 3. Orphaned topic directories, 4. Local state (`~/.local/state/teach-plat/`), 5. Scratch files in the repository root, Check first, Cleanup — what fills up, and how to reclaim it, Delete (+9 more)
 
-### Community 46 - "re"
-Cohesion: 0.09
-Nodes (11): authorship(), _cells(), _glob(), ledger_rows(), with_revalidated(), ActionsPinnedTests, unpinned(), locked() (+3 more)
+### Community 46 - "test_lockfile.py"
+Cohesion: 0.31
+Nodes (4): locked(), LockfileTests, norm(), requirement_names()
 
 ### Community 47 - "Deploying study to Kubernetes with Helm"
 Cohesion: 0.13
 Nodes (15): 1. Your values file, 2. Pick the image, 3. Preflight, 4. Deploy with an explicit tag, 5. Verify, 6. Roll back, 7. Tag what is published, Deploying study to Kubernetes with Helm (+7 more)
 
-### Community 48 - "Contributing"
-Cohesion: 0.12
-Nodes (16): Check before you push, Contributing, Conventions, How a lab gets proven before it is published, Licence and conduct, Merging and deploying the site, No braindumps, no NDA material, Optional: run it automatically before every `git push` (+8 more)
+### Community 48 - "pr_check.py"
+Cohesion: 0.05
+Nodes (41): Agents, Check before you push, Checks that must pass, Contributing, Conventions, Groundedness (advisory), How a lab gets proven before it is published, How big is my change? (+33 more)
 
 ### Community 49 - "next_work.py"
 Cohesion: 0.47
@@ -512,36 +525,36 @@ Cohesion: 0.07
 Nodes (21): AlertsTest, CitationsTest, ConntrackLabTest, ConntrackSizeTest, CpuPressureTest, LabContractTest, ListenQueueTest, MathisTest (+13 more)
 
 ### Community 54 - "upgrade_pins.py"
-Cohesion: 0.10
-Nodes (16): lab_title_ok(), lab_with_title(), tidy(), apt_versions(), build(), comparable(), _key(), main() (+8 more)
+Cohesion: 0.15
+Nodes (11): _html_committed(), apt_versions(), build(), comparable(), _key(), main(), pick_kind(), pick_patch() (+3 more)
 
 ### Community 55 - "search_topics"
-Cohesion: 0.16
+Cohesion: 0.17
 Nodes (5): _fold(), _informative(), search_topics(), _terms(), SearchTests
 
 ### Community 56 - "test_kc_meta.py"
-Cohesion: 0.08
-Nodes (28): Sources and licensing, bash_n(), check_tree(), banner(), decorate(), human_record(), lab_hash(), provenance() (+20 more)
+Cohesion: 0.09
+Nodes (26): bash_n(), check_tree(), banner(), decorate(), human_record(), lab_hash(), provenance(), source_commit() (+18 more)
 
 ### Community 57 - "curriculum_diff.py"
-Cohesion: 0.09
-Nodes (30): allowed(), _cell(), _check_needs_out(), citation_files_ok(), _diff_args(), _diff_lines(), dump_json(), _extract_args() (+22 more)
+Cohesion: 0.07
+Nodes (36): allowed(), _cell(), _check_needs_out(), classify(), _diff_args(), _diff_lines(), _diff_run(), dump_json() (+28 more)
 
 ### Community 59 - "check_syllabus.py"
-Cohesion: 0.09
-Nodes (16): AI certification roadmap, How each course cites its own syllabus, Model-provider certifications — researched in depth 2026-09-09, NVIDIA career track (researched 2026-09-09, owner's request), Phase 1 — AI fundamentals (extends the three cloud careers), Phase 2 — the technical tier, led by market demand, Phase 3 — specialists (need a verification pass before cataloguing), The five filters (+8 more)
+Cohesion: 0.11
+Nodes (15): AI certification roadmap, How each course cites its own syllabus, Model-provider certifications — researched in depth 2026-09-09, NVIDIA career track (researched 2026-09-09, owner's request), Phase 1 — AI fundamentals (extends the three cloud careers), Phase 2 — the technical tier, led by market demand, Phase 3 — specialists (need a verification pass before cataloguing), The five filters (+7 more)
 
 ### Community 61 - "fix_corrupted_content.py"
 Cohesion: 0.11
-Nodes (14): _cert_topic_ids(), find_bad_combos(), find_missing_videos(), _finish(), main(), _publish_if_complete(), _record_quota_block(), _refresh_status() (+6 more)
+Nodes (15): _cert_topic_ids(), find_bad_combos(), find_missing_videos(), _finish(), main(), _publish_if_complete(), _record_quota_block(), _refresh_status() (+7 more)
 
-### Community 62 - "release_notes.py"
-Cohesion: 0.16
-Nodes (11): compose(), file_at(), maintainers(), merge_body(), open_reset_pr(), parse_sections(), pr_numbers(), previous_tag() (+3 more)
+### Community 62 - "check_pr.py"
+Cohesion: 0.14
+Nodes (7): authorship(), _cells(), commits_of(), declared(), ledger_rows(), objectives_urls(), tracked_versions()
 
 ### Community 63 - "status_matrix.py"
 Cohesion: 0.11
-Nodes (14): frozen(), survey(), cert_topics(), check(), committed_spend(), keep_spend(), lab_cell(), lang_cell() (+6 more)
+Nodes (15): Known gaps, frozen(), survey(), cert_topics(), check(), committed_spend(), keep_spend(), lab_cell() (+7 more)
 
 ### Community 64 - "release-please-config.json"
 Cohesion: 0.18
@@ -553,19 +566,19 @@ Nodes (4): 2026-09-11, SyncCncfTests, json(), RejectsDamagedTranslations
 
 ### Community 66 - "test_groundedness.py"
 Cohesion: 0.11
-Nodes (10): Sign your commits (DCO), Determinism, Model, NoModelUntilNeeded, NoNetwork, overlap(), run(), Segmentation (+2 more)
+Nodes (9): Determinism, Model, NoModelUntilNeeded, NoNetwork, overlap(), run(), Segmentation, WeightsPin (+1 more)
 
 ### Community 68 - "The phases"
 Cohesion: 0.13
 Nodes (15): Can it read what we send it? (2026-09-11, second pass), Phase 1.5 — BUILT 2026-09-14 (option A), Phase 1.5 — closing the loop: checks that improve the page, Phase 1 — feedback, and the probe that answers it (2026-09-11), Phase 1 — SHIPPED 2026-09-09, Phase 1 — topic chat with a task harness, Phase 2 — BUILT 2026-09-14, Phase 2 — questions across one certification (+7 more)
 
 ### Community 69 - "topics"
-Cohesion: 0.09
-Nodes (16): get_cert(), get_status(), _status_snapshot(), get_cert(), list_certs(), topics(), get_syllabus(), list_certs() (+8 more)
+Cohesion: 0.16
+Nodes (10): 2026-09-17, get_cert(), get_status(), _status_snapshot(), get_cert(), list_certs(), topics(), get_syllabus() (+2 more)
 
 ### Community 70 - "test_kc_test.py"
-Cohesion: 0.07
-Nodes (29): evidence(), measure(), parse_cni(), resolve_env(), run_scenario(), stage(), runner_info(), _sh() (+21 more)
+Cohesion: 0.08
+Nodes (26): cmd_test(), slug(), evidence(), measure(), parse_cni(), resolve_env(), run_scenario(), stage() (+18 more)
 
 ### Community 71 - "bot_loop_check.js"
 Cohesion: 0.06
@@ -573,15 +586,15 @@ Nodes (24): fs, KEY, line, ONLY, path, PORT, REPO, SHAPES (+16 more)
 
 ### Community 72 - "Extraction"
 Cohesion: 0.07
-Nodes (7): BelowTopicLevel, Classes, Diff, FrozenFromABeta, row(), run_twice(), tree()
+Nodes (5): Classes, Diff, Extraction, run_twice(), tree()
 
-### Community 73 - "translation_study.py"
-Cohesion: 0.10
-Nodes (16): 1. Graphify — measured pilot, 2026-08-18, 2. OpenWiki — studied, not yet run (every run spends), 3. LangSmith — optional visibility, narrow fit, 4. The plan, 5. Costs, summarized, 6. Where the value actually is (owner's question, 2026-08-18), 7. Decisions that belong to the owner, Agentic Tooling Study: Graphify + OpenWiki (+ LangSmith) (+8 more)
+### Community 73 - "Agentic Tooling Study: Graphify + OpenWiki (+ LangSmith)"
+Cohesion: 0.18
+Nodes (10): 1. Graphify — measured pilot, 2026-08-18, 2. OpenWiki — studied, not yet run (every run spends), 3. LangSmith — optional visibility, narrow fit, 4. The plan, 5. Costs, summarized, 7. Decisions that belong to the owner, Agentic Tooling Study: Graphify + OpenWiki (+ LangSmith), Integration cautions (this repo specifically) (+2 more)
 
 ### Community 74 - "tracker.py"
-Cohesion: 0.10
-Nodes (16): 2026-07-16, _apply_snapshot_status(), document_text(), _exam_facts(), fetch_document(), _get(), _get_bytes(), _html_stream() (+8 more)
+Cohesion: 0.08
+Nodes (24): 2026-07-16, main(), add_cert(), load(), save(), _ai_yaml(), document_text(), _exam_facts() (+16 more)
 
 ### Community 75 - "translation_source_sha256"
 Cohesion: 0.15
@@ -592,8 +605,8 @@ Cohesion: 0.18
 Nodes (11): AI-generated content, ⚖️ Aviso Legal y de Marcas Registradas / Legal & Trademark Disclaimer, Certifications, Contributing, Contributors, For maintainers, How to use it, Licence (+3 more)
 
 ### Community 80 - "Operating the pipeline — for maintainers"
-Cohesion: 0.13
-Nodes (15): Checking curriculum updates, Content process, Deploying to Kubernetes, Environment variables, Keeping it honest over time, Operating the pipeline — for maintainers, Quality, Quickstart (maintainers) (+7 more)
+Cohesion: 0.12
+Nodes (16): Checking curriculum updates, Content process, Deploying to Kubernetes, Environment variables, Keeping it honest over time, Languages, Operating the pipeline — for maintainers, Quality (+8 more)
 
 ### Community 84 - "Documentation audit — 2026-10-14"
 Cohesion: 0.50
@@ -612,12 +625,12 @@ Cohesion: 0.14
 Nodes (13): Authorship, Depends on, Evidence, Findings ledger, How to test it from a clean clone, Kind, Known gaps, Provenance (+5 more)
 
 ### Community 88 - "check_provenance.py"
-Cohesion: 0.24
-Nodes (6): check_cert(), main(), _topics(), video_languages(), _a_cert_with_video(), TreeOnlyRender
+Cohesion: 0.60
+Nodes (3): check_cert(), main(), _topics()
 
-### Community 89 - "argparse"
-Cohesion: 0.11
-Nodes (12): evidence(), main(), main(), classify(), main(), main(), table(), main() (+4 more)
+### Community 89 - "json"
+Cohesion: 0.09
+Nodes (15): evidence(), main(), gh_api(), classify(), main(), complete_certs(), main(), publish() (+7 more)
 
 ### Community 90 - "video.md"
 Cohesion: 0.14
@@ -660,20 +673,20 @@ Cohesion: 0.10
 Nodes (4): MainTests, paged(), PlanTests, pr()
 
 ### Community 102 - "datetime"
-Cohesion: 0.15
-Nodes (12): backend_of(), _fmt(), in_tokens(), main(), rows(), session_windows(), _spend_section(), cooldown_until() (+4 more)
+Cohesion: 0.10
+Nodes (16): backend_of(), _fmt(), in_tokens(), main(), rows(), session_windows(), _spend_section(), by_topic() (+8 more)
 
-### Community 103 - "json"
-Cohesion: 0.36
-Nodes (5): 2026-09-11, main(), probe(), record(), show_history()
+### Community 103 - "is_bot_pr"
+Cohesion: 0.15
+Nodes (7): Sign your commits (DCO), dco(), is_bot_pr(), is_graph_refresh(), is_release_please(), is_release_pr(), noreply()
 
 ### Community 104 - "ReadingsTests"
 Cohesion: 0.09
 Nodes (8): document_stream(), _drop_running_heads(), _opens_reading_list(), _pdf_page_items(), _pdf_stream(), readings_by_domain(), make_pdf(), ReadingsTests
 
 ### Community 105 - "tree_sha256"
-Cohesion: 0.10
-Nodes (11): Result for v1.37 (2026-10-20), check_tree(), html_lines(), __init__(), html_snapshot(), number(), objective_weights(), parse_lpi_html() (+3 more)
+Cohesion: 0.12
+Nodes (15): Result for the LPIC canonical objective pages (2026-11-15), Result for v1.37 (2026-10-20), check_tree(), dump_yaml(), _extract_html(), _extract_run(), fetch_bytes(), html_snapshot() (+7 more)
 
 ### Community 107 - "has_subscription"
 Cohesion: 0.20
@@ -684,8 +697,8 @@ Cohesion: 0.53
 Nodes (4): fail(), ok(), ours(), lab_step.sh script
 
 ### Community 111 - "pytest"
-Cohesion: 0.08
-Nodes (29): Which labs are on Killercoda: `tested` and `loaded-untested`, check_known(), has_fix_verb(), load(), load_evidence(), load_targets(), main(), reason() (+21 more)
+Cohesion: 0.09
+Nodes (29): Sources and licensing, Glossary, Which labs are on Killercoda: `tested` and `loaded-untested`, check_known(), load(), load_evidence(), load_targets(), main() (+21 more)
 
 ### Community 112 - "model_comparison.py"
 Cohesion: 0.13
@@ -708,8 +721,8 @@ Cohesion: 0.12
 Nodes (19): Labs — what an audit found, 2026-08-08 (design parked, not started), down(), _down_cluster(), enter_hint(), _lab_name(), LabError, _load_spec(), load_spec_for() (+11 more)
 
 ### Community 124 - "quality_score.py"
-Cohesion: 0.07
-Nodes (31): _deliberate(), findings(), main(), main(), problems(), _skip(), _VendorTagLoader, block_for() (+23 more)
+Cohesion: 0.08
+Nodes (27): _deliberate(), findings(), main(), block_for(), chain_check(), Context, entry(), floor_check() (+19 more)
 
 ### Community 125 - "api.py"
 Cohesion: 0.06
@@ -719,12 +732,8 @@ Nodes (21): BotUsage, get_bot_stats(), get_catalog(), get_cert_video(), get_lang
 Cohesion: 0.14
 Nodes (15): _banner(), _clone(), cmd_export(), cmd_hint(), cmd_list(), cmd_migrate(), cmd_new(), cmd_validate() (+7 more)
 
-### Community 127 - "sitecustomize.py"
-Cohesion: 0.47
-Nodes (3): _connect(), _connect_ex(), _host()
-
 ### Community 129 - "ckad"
-Cohesion: 0.11
+Cohesion: 0.12
 Nodes (17): cka, ckad, Counts, Drift: frozen `certs/cka.md` vs its own v1.35 PDF, Drift: frozen `certs/ckad.md` vs its own v1.35 PDF, Flow, Impact: frozen `certs/cka.md` -> v1.37 (drives the classes), Impact: frozen `certs/ckad.md` -> v1.37 (drives the classes) (+9 more)
 
 ### Community 130 - "_up_container"
@@ -732,7 +741,7 @@ Cohesion: 0.17
 Nodes (7): _break_args(), _exec_script_cmd(), _owner_label(), _require(), _up_container(), ExecScriptCmdTests, OwnerLabelTests
 
 ### Community 132 - "cks"
-Cohesion: 0.10
+Cohesion: 0.09
 Nodes (17): ckne, Counts, Flow, Impact: frozen `certs/ckne.md` -> v2026-10-01 (drives the classes), Per-topic plan, Rules (from the code, not judgment), Upgrade plan: CKNE GA, cks (+9 more)
 
 ### Community 133 - "ConfirmTests"
@@ -743,37 +752,37 @@ Nodes (6): confirm(), lines(), markdown(), of(), ConfirmTests, Tty
 Cohesion: 0.20
 Nodes (4): get_topic(), GenerateLab, WriteLab, complete()
 
-### Community 135 - "plan_cert"
-Cohesion: 0.14
-Nodes (15): classify(), inventory(), load_syllabus(), _needles(), open_window(), plan_cert(), planned(), _ref() (+7 more)
+### Community 135 - "switch"
+Cohesion: 0.09
+Nodes (12): html_lines(), __init__(), lab_title_ok(), lab_with_title(), objective_weights(), superseded_mark(), superseded_note(), switch() (+4 more)
 
 ### Community 137 - "Automated review (Copilot)"
 Cohesion: 0.29
 Nodes (7): Authorship: who wrote it, who found what, who fixed it, Automated review (Copilot), How it behaves, How we work with it, Recording a review in the material, The graph refresh PR, When a PR is ready
 
+### Community 138 - "mcp_server.py"
+Cohesion: 0.20
+Nodes (6): _readable(), wrapped(), serve(), get_syllabus(), list_certs(), search_topics()
+
 ### Community 140 - "PureTests"
 Cohesion: 0.13
 Nodes (4): FakeGitHub, pr(), PublishTests, PureTests
 
-### Community 141 - "check_curriculum_consistency.py"
-Cohesion: 0.29
-Nodes (5): check(), load_baseline(), main(), key(), keys()
+### Community 141 - "7. The source chain"
+Cohesion: 0.25
+Nodes (7): No braindumps, no NDA material, Provenance is mandatory, Raising a topic's quality score, What you can contribute, Quality score, 7. The source chain, fail()
 
 ### Community 144 - "subprocess"
-Cohesion: 0.07
-Nodes (16): graphify_bin(), main(), normalized(), rebuild_in_copy(), regenerate(), touches_graph_sources(), main(), main() (+8 more)
+Cohesion: 0.09
+Nodes (16): graphify_bin(), main(), normalized(), rebuild_in_copy(), regenerate(), touches_graph_sources(), embedded_text(), fetch() (+8 more)
 
 ### Community 145 - "OpenWiki scope for teach-plat"
-Cohesion: 0.33
+Cohesion: 0.40
 Nodes (4): OpenWiki scope for teach-plat, Style, What NOT to document, What to document
 
 ### Community 146 - "Curriculum upgrades: deterministic, and only what changed"
-Cohesion: 0.12
-Nodes (18): How issue forms work, Releases, milestones and the board, Cost: scoped edits versus full regeneration, Curriculum upgrades: deterministic, and only what changed, Efficiency: how this update came out, Kubernetes 1.37 and Killercoda, Phase 2, measured (2026-10-21), Phase 2: the edit script, `scripts/upgrade_versions.py` (+10 more)
-
-### Community 150 - "test_check_pr.py"
-Cohesion: 0.27
-Nodes (3): verify_workflow(), VerifyWorkflowTests, WhereItRanTests
+Cohesion: 0.09
+Nodes (22): Releases, milestones and the board, Cost: scoped edits versus full regeneration, Curriculum upgrades: deterministic, and only what changed, Efficiency: how this update came out, Kubernetes 1.37 and Killercoda, Lessons, Phase 2, measured (2026-10-21), Phase 2: the edit script, `scripts/upgrade_versions.py` (+14 more)
 
 ### Community 152 - "1.1 Title"
 Cohesion: 0.50
@@ -784,31 +793,27 @@ Cohesion: 0.33
 Nodes (3): legal_section(), LegalNoticeTests, owner()
 
 ### Community 156 - "FAQ — how the ecosystem works, honestly"
-Cohesion: 0.12
-Nodes (18): Contributing, Deployment, Determinism and provenance, FAQ — how the ecosystem works, honestly, Hallucination and groundedness, Killercoda, Known gaps, Labs and the runner (+10 more)
+Cohesion: 0.18
+Nodes (12): Deployment, Determinism and provenance, FAQ — how the ecosystem works, honestly, Hallucination and groundedness, Killercoda, Labs and the runner, Reviews: AI and human, Security (+4 more)
 
 ### Community 157 - "lint_content.py"
-Cohesion: 0.08
+Cohesion: 0.07
 Nodes (30): Catalog by Categories, CLI, Code Architecture, Data Model, Decoupled Lab Runner (Future, Go), Design Principles, Educational Platform, Execution Modes + Exercise Videos (SDD — evaluation, pending implementation) (+22 more)
 
 ### Community 158 - "pipeline.py"
-Cohesion: 0.15
-Nodes (14): generate_with_retries(), main(), budget(), default_languages(), is_fatal(), is_retryable(), load(), me() (+6 more)
-
-### Community 160 - "test_lint_content.py"
-Cohesion: 0.11
-Nodes (6): Baseline, Broken, Extract, found(), Prompts, Tree
+Cohesion: 0.09
+Nodes (22): What changed in the machinery this session, and why you should not undo it, 2026-10-15, Generation backends, main(), generate(), generate_with_retries(), budget(), certs() (+14 more)
 
 ### Community 164 - "docs_impact"
 Cohesion: 0.25
-Nodes (7): Content generation, in detail, Curriculum upgrade, in detail, Labs, in detail, Level 2: each flow, with the scripts and what blocks, Pull request lifecycle, in detail, Release, in detail, release_notes_ready()
+Nodes (5): Pull request lifecycle, in detail, docs_impact(), impact(), is_prose(), repo_prose()
 
 ### Community 165 - "pytest"
-Cohesion: 0.24
-Nodes (11): url_allowed(), validate_envs(), _envs(), test_allowed_urls_pass(), test_bad_cilium_supported_minor(), test_bad_cilium_tag_reaching_cilium_install(), test_bad_kubernetes_patch(), test_bad_runtime_and_cli_versions() (+3 more)
+Cohesion: 0.22
+Nodes (12): load_envs(), url_allowed(), validate_envs(), _envs(), test_allowed_urls_pass(), test_bad_cilium_supported_minor(), test_bad_cilium_tag_reaching_cilium_install(), test_bad_kubernetes_patch() (+4 more)
 
 ### Community 166 - "test_lpic1_exam_labels.py"
-Cohesion: 0.29
+Cohesion: 0.32
 Nodes (3): ExamLabel, exams_named(), material()
 
 ### Community 167 - "Content Status"
@@ -823,17 +828,13 @@ Nodes (4): I_UNDERSTAND_THIS_IS_A_DISPOSABLE_VM, LAB_DISPOSABLE, background.sh s
 Cohesion: 0.40
 Nodes (4): I_UNDERSTAND_THIS_IS_A_DISPOSABLE_VM, LAB_DISPOSABLE, cleanup.sh script, STUDY_LAB
 
-### Community 170 - "_extract_html"
-Cohesion: 0.13
-Nodes (11): dump_yaml(), _extract_html(), _extract_run(), fetch_bytes(), _html_committed(), _is_marker(), join(), parse_layout() (+3 more)
+### Community 170 - "Roadmap — where this is and where it goes"
+Cohesion: 0.25
+Nodes (8): Current focus — set 2026-09-11, Roadmap — where this is and where it goes, Smaller things, when there is an appetite, Standing decisions worth not re-litigating, Study bot — the phases after this one, What is next, Where it is, Where we left off — 2026-09-30
 
 ### Community 171 - "default_spec"
 Cohesion: 0.38
 Nodes (3): default_spec(), script_resources(), Resources
-
-### Community 173 - "GitHub"
-Cohesion: 0.36
-Nodes (6): GitHub, main(), summary(), commit_subjects(), main(), merged_prs()
 
 ### Community 175 - "1-1-demo-linux-lab/verify.sh"
 Cohesion: 0.40
@@ -855,10 +856,6 @@ Nodes (4): I_UNDERSTAND_THIS_IS_A_DISPOSABLE_VM, LAB_DISPOSABLE, verify.sh scrip
 Cohesion: 0.50
 Nodes (3): DEBIAN_FRONTEND, KUBECONFIG, bootstrap-kubeadm.sh script
 
-### Community 188 - "publish_if_complete.py"
-Cohesion: 0.29
-Nodes (7): complete_certs(), is_complete(), main(), publish(), _record(), _save(), _topic_ids()
-
 ### Community 206 - "response"
 Cohesion: 0.13
 Nodes (4): OffSwitchTests, response(), ThinkingTests, VerdictTests
@@ -879,17 +876,17 @@ Nodes (11): Building features on it, Developers — use the API, run your own co
 Cohesion: 0.17
 Nodes (12): [0.6.10](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.9...v0.6.10) (2026-11-14), [0.6.2](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.1...v0.6.2) (2026-10-26), [0.6.5](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.4...v0.6.5) (2026-11-07), [0.6.6](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.5...v0.6.6) (2026-11-07), [0.6.7](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.6...v0.6.7) (2026-11-11), Bug Fixes, Bug Fixes, Changelog (+4 more)
 
-### Community 214 - "cite_checker"
-Cohesion: 0.22
-Nodes (8): meta_ok(), _catalog_certs(), cite_checker(), meta(), ok(), wants(), _lpic_line(), _lpic_questions()
+### Community 214 - "_guard_run"
+Cohesion: 0.12
+Nodes (16): _catalog_certs(), citation_files_ok(), cite_checker(), meta(), ok(), wants(), _git_text(), _guard_run() (+8 more)
 
 ### Community 215 - "bot_stats.py"
-Cohesion: 0.06
-Nodes (15): accepted(), _blank(), _known_models(), load(), path(), record(), _write(), client_id() (+7 more)
+Cohesion: 0.12
+Nodes (7): accepted(), _blank(), _known_models(), load(), record(), AcceptanceTests, StoredShapeTests
 
 ### Community 217 - "kubectl"
-Cohesion: 0.17
-Nodes (13): Current focus — set 2026-09-11, Roadmap — where this is and where it goes, Smaller things, when there is an appetite, Standing decisions worth not re-litigating, Study bot — the phases after this one, What is next, Where it is, Where we left off — 2026-09-30 (+5 more)
+Cohesion: 0.36
+Nodes (6): 2026-08-03, deployed_tags(), in_registry(), kubectl(), main(), usage()
 
 ### Community 218 - "topic_pr.py"
 Cohesion: 0.20
@@ -914,6 +911,10 @@ Nodes (7): done(), InFlight, fake(), no_api(), only_git(), fake(), fake()
 ### Community 224 - "_domain_markers"
 Cohesion: 0.22
 Nodes (4): _domain_markers(), _domain_of(), _heading_like(), _name_pattern()
+
+### Community 227 - "_glob"
+Cohesion: 0.33
+Nodes (3): _glob(), image_paths(), site_impact()
 
 ### Community 228 - "HtmlExtraction"
 Cohesion: 0.08
@@ -940,28 +941,28 @@ Cohesion: 0.40
 Nodes (5): Compare several auditors, Propose a new criterion, Run it, Self-audit: how to check this repo yourself, What is in this folder
 
 ### Community 239 - "How it works"
-Cohesion: 0.20
-Nodes (10): 1. Content generation, 2. Labs, 3. Pull request lifecycle, 4. Release, 5. Curriculum upgrade, Glossary, How it works, Level 0: the whole thing in one picture (+2 more)
+Cohesion: 0.12
+Nodes (15): 1. Content generation, 2. Labs, 3. Pull request lifecycle, 4. Release, 5. Curriculum upgrade, Content generation, in detail, Curriculum upgrade, in detail, How it works (+7 more)
 
 ### Community 242 - "NEXT.md"
-Cohesion: 0.29
-Nodes (4): Highlights, Thanks, Upgrade notes, sh()
+Cohesion: 0.50
+Nodes (3): Highlights, Thanks, Upgrade notes
 
-### Community 244 - "_agent_completer"
-Cohesion: 0.10
-Nodes (13): Generation backends, dominant(), effective(), main(), recent(), _agent_completer(), complete(), _cli_env() (+5 more)
+### Community 244 - "check_config.py"
+Cohesion: 0.43
+Nodes (4): dominant(), effective(), main(), recent()
 
 ### Community 245 - "normalize"
-Cohesion: 0.21
-Nodes (7): diff(), _diff_run(), _match_domains(), _match_objectives(), normalize(), same_weight(), similarity()
+Cohesion: 0.23
+Nodes (6): diff(), _match_domains(), _match_objectives(), normalize(), same_weight(), similarity()
 
 ### Community 247 - "Upgrade plan: LPIC canonical objective pages"
 Cohesion: 0.15
 Nodes (13): Counts, Flow, Impact: frozen `certs/lpic-1.md` -> v5.0 (drives the classes), Impact: frozen `certs/lpic-2.md` -> v4.5.0 (drives the classes), lpic-1, lpic-2, Per-topic plan, Per-topic plan (+5 more)
 
 ### Community 249 - "check_citations.py"
-Cohesion: 0.21
-Nodes (13): audit(), check(), changed_content_files(), citations(), fetch_sha256(), host_of(), is_official(), is_pinned() (+5 more)
+Cohesion: 0.05
+Nodes (26): audit(), check(), changed_content_files(), citations(), fetch_sha256(), host_of(), is_official(), is_pinned() (+18 more)
 
 ### Community 254 - "From issue to release"
 Cohesion: 0.33
@@ -971,101 +972,57 @@ Nodes (6): Every label, who sets it, From issue to release, Milestones, Review a
 Cohesion: 0.18
 Nodes (4): get_topic(), get_topic(), ContractTests, TopicTests
 
-### Community 257 - "Content Workflow"
-Cohesion: 0.25
-Nodes (8): Backends, Content Workflow, Everything the pipeline produces is declared in `pipeline.yaml`, Failure modes worth knowing, Language flow: author once in English, translate outwards, Switching to Gemini (or any CLI agent), Translating instead of re-authoring, Unattended runs and quota
+### Community 256 - "Client"
+Cohesion: 0.24
+Nodes (3): ask(), ask_retrying(), Client
+
+### Community 257 - "The loop"
+Cohesion: 0.12
+Nodes (16): 1. Snapshot the syllabus — once per certification, 2b. The quality floor — the same standard for every backend, 2c. What "quality" can and cannot be proven mechanically, 3. Audit — never skip this, 4. Status, 5. Commit, Backends, Content Workflow (+8 more)
 
 ### Community 258 - "exam_version_changes"
 Cohesion: 0.40
 Nodes (3): exam_version_changes(), load(), objectives_document()
 
-### Community 259 - "collections"
-Cohesion: 0.15
-Nodes (7): main(), _money(), rows(), _tokens(), _cmd(), test_ensure_image_builds_locally_and_never_pulls(), test_k8s_inner_dockerd_listens_on_the_unix_socket_only()
-
-### Community 262 - "check_claims.py"
-Cohesion: 0.27
-Nodes (3): ask(), main(), references()
+### Community 259 - "argparse"
+Cohesion: 0.08
+Nodes (18): main(), problems(), _skip(), _VendorTagLoader, main(), main(), table(), main() (+10 more)
 
 ### Community 264 - "attach_readings"
 Cohesion: 0.14
 Nodes (6): attach_readings(), _host(), merge_readings(), official_domains(), _same_reading(), AttachReadingsTests
 
-### Community 265 - "check_api_facts.py"
-Cohesion: 0.43
-Nodes (4): check(), main(), spec_kinds(), tracked_versions()
+### Community 265 - "time"
+Cohesion: 0.08
+Nodes (14): Verification: what is proven, and what is only assumed, 6. Where the value actually is (owner's question, 2026-08-18), check(), main(), spec_kinds(), tracked_versions(), main(), pending() (+6 more)
 
 ### Community 267 - "milestone_mismatch"
 Cohesion: 0.25
 Nodes (4): exam_version(), milestone_mismatch(), spec_mismatch(), version_matches()
 
-### Community 268 - "check_sources.py"
-Cohesion: 0.23
-Nodes (5): source_domains(), catalogue(), cited_domains(), duplicate_keys(), main()
-
-### Community 270 - "pr_check.py"
-Cohesion: 0.33
-Nodes (8): changed(), check(), graph_status(), groundedness_cached(), main(), report(), run(), verify_ci_commands()
-
-### Community 271 - "Using it, in detail"
-Cohesion: 0.20
-Nodes (10): Ask questions about the material with a local model (RAG), Command line, Practice: break-and-fix labs, REST API, Study offline, sovereign, The study bot on the site (not sovereign — your own key), Use it from your own AI agent (MCP), Use it in 2 minutes (+2 more)
-
 ### Community 272 - "graded"
 Cohesion: 0.29
 Nodes (4): Re-probing, and two things the second run taught (2026-09-14), detect_language(), graded(), probe_languages()
 
-### Community 273 - "verdict"
-Cohesion: 0.16
-Nodes (7): off_switch(), rejects_reasoning(), thinking_mode(), thought(), tool_call_of(), tool_verdict(), verdict()
-
-### Community 274 - "norm"
-Cohesion: 0.29
-Nodes (5): build_index(), key_services(), norm(), sdk_ids(), unattributed()
-
-### Community 275 - "catalog.py"
-Cohesion: 0.10
-Nodes (14): main(), add_cert(), _BlockDumper, catalog_path(), load(), load_models(), models_path(), root() (+6 more)
+### Community 273 - "probe_tools"
+Cohesion: 0.20
+Nodes (5): material(), probe_tools(), tool_call_of(), tool_verdict(), verdict()
 
 ### Community 276 - "Killercoda is an export target, never the source"
 Cohesion: 0.22
 Nodes (9): Evidence per target, How a lab gets proven before it is published, Killercoda is an export target, never the source, Limits and open questions, Publish: automatic on merge, Publish by hand (the same thing, when you want to see it), Run a lab anywhere, What each scenario says about itself (+1 more)
 
-### Community 277 - "ocr_pdf.py"
-Cohesion: 0.36
-Nodes (4): embedded_text(), fetch(), main(), ocr()
-
-### Community 279 - ".teach"
-Cohesion: 0.36
-Nodes (3): Checks that must pass, Groundedness (advisory), StudentCliSmokeTests
-
-### Community 280 - "scan"
-Cohesion: 0.29
-Nodes (5): Lessons, _headings(), minor_below(), scan(), _sections()
-
-### Community 281 - "The loop"
-Cohesion: 0.25
-Nodes (8): 1. Snapshot the syllabus — once per certification, 2. Generate, 2b. The quality floor — the same standard for every backend, 2c. What "quality" can and cannot be proven mechanically, 4. Status, 5. Commit, The loop, The syllabus-change trigger
-
-### Community 283 - "Pull requests"
-Cohesion: 0.33
-Nodes (6): Agents, How big is my change?, Labels, Pull requests, Size and scope, Triage and response times
+### Community 281 - "[0.6.9](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.8...v0.6.9) (2026-11-13)"
+Cohesion: 0.67
+Nodes (3): [0.6.9](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.8...v0.6.9) (2026-11-13), Bug Fixes, Features
 
 ### Community 284 - "scope"
 Cohesion: 0.33
 Nodes (3): generated_current(), kinds(), scope()
 
-### Community 285 - "gen_readme_table.py"
-Cohesion: 0.47
-Nodes (3): main(), status_rows(), table()
-
-### Community 288 - "run_cert.py"
-Cohesion: 0.47
-Nodes (3): main(), pending_topics(), run()
-
 ### Community 293 - "run_batch.py"
-Cohesion: 0.16
-Nodes (8): generate(), in_flight(), lab_only(), pending(), _quiet(), _sort_key(), topics_in_files(), topics_in_worktrees()
+Cohesion: 0.13
+Nodes (11): in_flight(), lab_only(), main(), pending(), _quiet(), _sort_key(), topics_in_files(), topics_in_worktrees() (+3 more)
 
 ### Community 295 - "[0.4.0](https://github.com/villadalmine/study-cybercirujas/compare/v0.3.0...v0.4.0) (2026-10-20)"
 Cohesion: 0.40
@@ -1111,29 +1068,29 @@ Nodes (3): [0.6.3](https://github.com/villadalmine/study-cybercirujas/compare/v0
 Cohesion: 0.67
 Nodes (3): [0.6.8](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.7...v0.6.8) (2026-11-13), Bug Fixes, Features
 
-### Community 308 - "[0.6.9](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.8...v0.6.9) (2026-11-13)"
+### Community 308 - "[0.6.11](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.10...v0.6.11) (2026-11-18)"
 Cohesion: 0.67
-Nodes (3): [0.6.9](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.8...v0.6.9) (2026-11-13), Bug Fixes, Features
+Nodes (3): [0.6.11](https://github.com/villadalmine/study-cybercirujas/compare/v0.6.10...v0.6.11) (2026-11-18), Bug Fixes, Features
 
 ## Knowledge Gaps
 - **24 isolated node(s):** `KUBECONFIG`, `DEBIAN_FRONTEND`, `teach-plat`, `TEACH_AGENT`, `TEACH_OFFLINE` (+19 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1836 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **122 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1840 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **132 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `History` connect `History` to `RejectsDamagedTranslations`, `video.py`, `json`, `tracker.py`, `README.md`, `topic_content`, `steer.py`, `_verify_translation`?**
-  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+- **Why does `History` connect `History` to `RejectsDamagedTranslations`, `video.py`, `topics`, `tracker.py`, `README.md`, `topic_content`, `_verify_translation`, `kubectl`, `pipeline.py`?**
+  _High betweenness centrality (0.025) - this node is a cross-community bridge._
 - **What connects `KUBECONFIG`, `DEBIAN_FRONTEND`, `teach-plat` to the rest of the system?**
   _24 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `teach/cli.py` be split into smaller, more focused modules?**
   _Cohesion score 0.07673469387755102 - nodes in this community are weakly interconnected._
-- **Why does `response()` connect `response` to `translation_study.py`, `pathlib`?**
+- **Why does `response()` connect `response` to `time`, `pathlib`?**
   _High betweenness centrality (0.024) - this node is a cross-community bridge._
 - **Should `lab/cli.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.09634146341463415 - nodes in this community are weakly interconnected._
-- **Why does `kubectl()` connect `kubectl` to `video.py`, `runner.py`, `Deploying study to Kubernetes with Helm`, `Agent Synchronization & Idea Queue (docs/AGENTS_SYNC.md)`, `Backlog`, `topic_content`, `Developers — use the API, run your own copy, build on it`, `History`, `Operating the pipeline — for maintainers`, `_verify_translation`, `Using it, in detail`, `subprocess`, `up`?**
-  _High betweenness centrality (0.021) - this node is a cross-community bridge._
+  _Cohesion score 0.125 - nodes in this community are weakly interconnected._
+- **Why does `kubectl()` connect `kubectl` to `video.py`, `Roadmap — where this is and where it goes`, `runner.py`, `Deploying study to Kubernetes with Helm`, `Agent Synchronization & Idea Queue (docs/AGENTS_SYNC.md)`, `Backlog`, `topic_content`, `Developers — use the API, run your own copy, build on it`, `Operating the pipeline — for maintainers`, `_verify_translation`, `pr_check.py`, `subprocess`, `up`?**
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
 - **Should `video.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.10372340425531915 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07890122735242548 - nodes in this community are weakly interconnected._

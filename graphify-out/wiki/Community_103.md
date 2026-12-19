@@ -1,39 +1,40 @@
 # Community 103
 
-> 8 nodes · cohesion 0.36
+> 13 nodes · cohesion 0.15
 
 ## Key Concepts
 
-- **quota.py** (16 connections) — `scripts/quota.py`
-- **probe()** (7 connections) — `scripts/quota.py`
-- **main()** (6 connections) — `scripts/quota.py`
-- **record()** (3 connections) — `scripts/quota.py`
-- **show_history()** (3 connections) — `scripts/quota.py`
-- **2026-09-11** (2 connections) — `docs/HISTORY.md`
-- **Detect whether the AI backend currently has quota, and record the history.…** (1 connections) — `scripts/quota.py`
-- **Returns (exit-style status, detail). Cheap by construction: the prompt asks for…** (1 connections) — `scripts/quota.py`
+- **is_bot_pr()** (7 connections) — `scripts/check_pr.py`
+- **dco()** (5 connections) — `scripts/check_pr.py`
+- **noreply()** (5 connections) — `scripts/check_pr.py`
+- **is_release_please()** (4 connections) — `scripts/check_pr.py`
+- **is_release_pr()** (4 connections) — `scripts/check_pr.py`
+- **is_graph_refresh()** (3 connections) — `scripts/check_pr.py`
+- **Sign your commits (DCO)** (3 connections) — `CONTRIBUTING.md`
+- **The graph bot's PR: its fixed branch, opened by the Actions bot from this…** (1 connections) — `scripts/check_pr.py`
+- **The Release PR: opened by the releases GitHub App from a branch of this…** (1 connections) — `scripts/check_pr.py`
+- **The Release PR itself, not the notes-reset PR that shares its exemption.** (1 connections) — `scripts/check_pr.py`
+- **A PR a workflow of ours opens, which cannot cite its own CI run: the graph…** (1 connections) — `scripts/check_pr.py`
+- **`<id>+<login>@users.noreply.github.com` or `<login>@users.noreply.github.com`.** (1 connections) — `scripts/check_pr.py`
+- **One problem per commit without a valid Signed-off-by (empty: all signed, or…** (1 connections) — `scripts/check_pr.py`
 
 ## Relationships
 
-- [Community 70](Community_70.md) (4 shared connections)
-- [Community 43](Community_43.md) (4 shared connections)
-- [Community 89](Community_89.md) (2 shared connections)
-- [Community 37](Community_37.md) (2 shared connections)
-- [Community 158](Community_158.md) (2 shared connections)
-- [Community 144](Community_144.md) (2 shared connections)
-- [Community 102](Community_102.md) (1 shared connections)
-- [Community 7](Community_7.md) (1 shared connections)
-- [Community 15](Community_15.md) (1 shared connections)
+- [Community 62](Community_62.md) (6 shared connections)
+- [Community 32](Community_32.md) (4 shared connections)
+- [Community 31](Community_31.md) (1 shared connections)
+- [Community 141](Community_141.md) (1 shared connections)
+- [Community 66](Community_66.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/HISTORY.md`
-- `scripts/quota.py`
+- `CONTRIBUTING.md`
+- `scripts/check_pr.py`
 
 ## Audit Trail
 
-- EXTRACTED: 28 (97%)
-- INFERRED: 1 (3%)
+- EXTRACTED: 23 (92%)
+- INFERRED: 2 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

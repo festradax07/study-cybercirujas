@@ -1,12 +1,13 @@
 # Community 80
 
-> 15 nodes · cohesion 0.13
+> 16 nodes · cohesion 0.12
 
 ## Key Concepts
 
 - **Operating the pipeline — for maintainers** (12 connections) — `docs/OPERATING.md`
 - **Checking curriculum updates** (5 connections) — `docs/OPERATING.md`
 - **Environment variables** (2 connections) — `docs/OPERATING.md`
+- **Languages** (2 connections) — `docs/OPERATING.md`
 - **Unattended generation timer** (2 connections) — `docs/OPERATING.md`
 - **Content process** (1 connections) — `docs/OPERATING.md`
 - **Deploying to Kubernetes** (1 connections) — `docs/OPERATING.md`
@@ -22,9 +23,9 @@
 
 ## Relationships
 
+- [Community 265](Community_265.md) (1 shared connections)
 - [Community 110](Community_110.md) (1 shared connections)
-- [Community 244](Community_244.md) (1 shared connections)
-- [Community 73](Community_73.md) (1 shared connections)
+- [Community 158](Community_158.md) (1 shared connections)
 - [Community 217](Community_217.md) (1 shared connections)
 
 ## Source Files
@@ -33,8 +34,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 17 (94%)
-- INFERRED: 1 (6%)
+- EXTRACTED: 17 (89%)
+- INFERRED: 2 (11%)
 - AMBIGUOUS: 0 (0%)
 
 ---

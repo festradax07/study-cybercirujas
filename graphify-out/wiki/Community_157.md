@@ -1,6 +1,6 @@
 # Community 157
 
-> 42 nodes · cohesion 0.08
+> 43 nodes · cohesion 0.07
 
 ## Key Concepts
 
@@ -27,24 +27,23 @@
 - **Code Architecture** (2 connections) — `docs/ORIGINAL_DESIGN.md`
 - **Execution Modes + Exercise Videos (SDD — evaluation, pending implementation)** (2 connections) — `docs/ORIGINAL_DESIGN.md`
 - **Labs** (2 connections) — `docs/ORIGINAL_DESIGN.md`
+- **concurrent_futures** (2 connections)
 - **CLI** (1 connections) — `docs/ORIGINAL_DESIGN.md`
-- **Data Model** (1 connections) — `docs/ORIGINAL_DESIGN.md`
-- *... and 17 more nodes in this community*
+- *... and 18 more nodes in this community*
 
 ## Relationships
 
-- [Community 43](Community_43.md) (6 shared connections)
+- [Community 43](Community_43.md) (7 shared connections)
 - [Community 144](Community_144.md) (5 shared connections)
-- [Community 46](Community_46.md) (4 shared connections)
+- [Community 31](Community_31.md) (4 shared connections)
 - [Community 54](Community_54.md) (2 shared connections)
-- [Community 89](Community_89.md) (2 shared connections)
-- [Community 56](Community_56.md) (2 shared connections)
-- [Community 160](Community_160.md) (1 shared connections)
-- [Community 259](Community_259.md) (1 shared connections)
-- [Community 249](Community_249.md) (1 shared connections)
+- [Community 259](Community_259.md) (2 shared connections)
+- [Community 105](Community_105.md) (2 shared connections)
+- [Community 26](Community_26.md) (1 shared connections)
 - [Community 110](Community_110.md) (1 shared connections)
 - [Community 107](Community_107.md) (1 shared connections)
 - [Community 121](Community_121.md) (1 shared connections)
+- [Community 249](Community_249.md) (1 shared connections)
 
 ## Source Files
 
@@ -53,7 +52,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 90 (98%)
+- EXTRACTED: 91 (98%)
 - INFERRED: 2 (2%)
 - AMBIGUOUS: 0 (0%)
 

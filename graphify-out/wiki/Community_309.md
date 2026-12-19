@@ -1,24 +1,23 @@
 # Community 309
 
-> 3 nodes · cohesion 0.67
+> 2 nodes · cohesion 1.00
 
 ## Key Concepts
 
-- **.test_the_bot_exemption_reads_the_author_and_repo_from_the_event()** (3 connections) — `tests/test_check_pr.py`
-- **run()** (1 connections) — `tests/test_check_pr.py`
-- **Through main(): the event payload decides, and an exempt PR writes no runs file.** (1 connections) — `tests/test_check_pr.py`
+- **Tree** (2 connections) — `tests/test_lint_content.py`
+- **.test_the_baseline_is_sorted_and_names_only_material_files()** (1 connections) — `tests/test_lint_content.py`
 
 ## Relationships
 
-- [Community 40](Community_40.md) (1 shared connections)
+- [Community 43](Community_43.md) (1 shared connections)
 
 ## Source Files
 
-- `tests/test_check_pr.py`
+- `tests/test_lint_content.py`
 
 ## Audit Trail
 
-- EXTRACTED: 3 (100%)
+- EXTRACTED: 2 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

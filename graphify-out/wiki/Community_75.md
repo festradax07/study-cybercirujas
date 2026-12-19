@@ -37,10 +37,11 @@
 - [Community 10](Community_10.md) (3 shared connections)
 - [Community 29](Community_29.md) (2 shared connections)
 - [Community 294](Community_294.md) (2 shared connections)
-- [Community 156](Community_156.md) (2 shared connections)
 - [video.py](video.py.md) (1 shared connections)
 - [Community 1](Community_1.md) (1 shared connections)
-- [Community 19](Community_19.md) (1 shared connections)
+- [Community 156](Community_156.md) (1 shared connections)
+- [Community 158](Community_158.md) (1 shared connections)
+- [Community 141](Community_141.md) (1 shared connections)
 - [Community 7](Community_7.md) (1 shared connections)
 
 ## Source Files

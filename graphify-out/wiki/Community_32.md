@@ -1,50 +1,43 @@
 # Community 32
 
-> 63 nodes · cohesion 0.06
+> 19 nodes · cohesion 0.16
 
 ## Key Concepts
 
-- **check_pr.py** (63 connections) — `scripts/check_pr.py`
 - **main()** (32 connections) — `scripts/check_pr.py`
 - **check()** (14 connections) — `scripts/check_pr.py`
-- **docs_impact()** (7 connections) — `scripts/check_pr.py`
-- **is_bot_pr()** (7 connections) — `scripts/check_pr.py`
 - **sections()** (7 connections) — `scripts/check_pr.py`
 - **cited_runs()** (6 connections) — `scripts/check_pr.py`
-- **upgrade_specs()** (6 connections) — `scripts/check_pr.py`
 - **Path** (6 connections)
-- **base_texts()** (5 connections) — `scripts/check_pr.py`
-- **dco()** (5 connections) — `scripts/check_pr.py`
-- **impact()** (5 connections) — `scripts/check_pr.py`
-- **noreply()** (5 connections) — `scripts/check_pr.py`
 - **quality_only()** (5 connections) — `scripts/check_pr.py`
-- **renamed_from()** (5 connections) — `scripts/check_pr.py`
-- **repo_prose()** (5 connections) — `scripts/check_pr.py`
-- **site_impact()** (5 connections) — `scripts/check_pr.py`
-- **commits_of()** (4 connections) — `scripts/check_pr.py`
-- **declared()** (4 connections) — `scripts/check_pr.py`
 - **declared_scope()** (4 connections) — `scripts/check_pr.py`
-- **disclosure()** (4 connections) — `scripts/check_pr.py`
-- **gh_api()** (4 connections) — `scripts/check_pr.py`
-- **image_paths()** (4 connections) — `scripts/check_pr.py`
-- **is_prose()** (4 connections) — `scripts/check_pr.py`
-- **is_release_please()** (4 connections) — `scripts/check_pr.py`
-- *... and 38 more nodes in this community*
+- **material_dirs()** (4 connections) — `scripts/check_pr.py`
+- **read_labels()** (4 connections) — `scripts/check_pr.py`
+- **read_milestone()** (4 connections) — `scripts/check_pr.py`
+- **changed_files()** (3 connections) — `scripts/check_pr.py`
+- **code_lines_changed()** (3 connections) — `scripts/check_pr.py`
+- **head_catalog()** (2 connections) — `scripts/check_pr.py`
+- **`## Heading` → its text, with HTML comments removed.** (1 connections) — `scripts/check_pr.py`
+- **meta.yaml files that are the only change in their topic/language and differ…** (1 connections) — `scripts/check_pr.py`
+- **The one scope the Scope section declares, and the problems if it is not exactly…** (1 connections) — `scripts/check_pr.py`
+- **The title `gh api .../issues/N --jq '.milestone.title // empty'` writes; empty…** (1 connections) — `scripts/check_pr.py`
+- **(repo, run id) linked under '### Where it ran' inside Evidence.** (1 connections) — `scripts/check_pr.py`
+- **One label per line, as `gh api .../labels --jq '.[].name'` writes them.** (1 connections) — `scripts/check_pr.py`
 
 ## Relationships
 
-- [Community 46](Community_46.md) (14 shared connections)
-- [Community 144](Community_144.md) (9 shared connections)
-- [Community 54](Community_54.md) (7 shared connections)
-- [Community 267](Community_267.md) (5 shared connections)
-- [Community 284](Community_284.md) (5 shared connections)
-- [Community 164](Community_164.md) (3 shared connections)
-- [Community 70](Community_70.md) (3 shared connections)
-- [Community 258](Community_258.md) (3 shared connections)
-- [Community 287](Community_287.md) (3 shared connections)
-- [Community 43](Community_43.md) (3 shared connections)
-- [Community 89](Community_89.md) (2 shared connections)
-- [Community 62](Community_62.md) (2 shared connections)
+- [Community 62](Community_62.md) (17 shared connections)
+- [Community 103](Community_103.md) (4 shared connections)
+- [Community 164](Community_164.md) (4 shared connections)
+- [Community 31](Community_31.md) (3 shared connections)
+- [Community 144](Community_144.md) (2 shared connections)
+- [Community 227](Community_227.md) (2 shared connections)
+- [Community 54](Community_54.md) (2 shared connections)
+- [Community 271](Community_271.md) (2 shared connections)
+- [Community 284](Community_284.md) (2 shared connections)
+- [Community 283](Community_283.md) (1 shared connections)
+- [Community 267](Community_267.md) (1 shared connections)
+- [Community 258](Community_258.md) (1 shared connections)
 
 ## Source Files
 
@@ -52,8 +45,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 170 (98%)
-- INFERRED: 4 (2%)
+- EXTRACTED: 72 (99%)
+- INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

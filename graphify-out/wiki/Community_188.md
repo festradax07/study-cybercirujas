@@ -1,41 +1,28 @@
 # Community 188
 
-> 11 nodes · cohesion 0.29
+> 7 nodes · cohesion 0.43
 
 ## Key Concepts
 
-- **publish_if_complete.py** (19 connections) — `scripts/publish_if_complete.py`
-- **is_complete()** (7 connections) — `scripts/publish_if_complete.py`
-- **main()** (6 connections) — `scripts/publish_if_complete.py`
-- **complete_certs()** (4 connections) — `scripts/publish_if_complete.py`
-- **publish()** (4 connections) — `scripts/publish_if_complete.py`
-- **_record()** (3 connections) — `scripts/publish_if_complete.py`
-- **_save()** (3 connections) — `scripts/publish_if_complete.py`
-- **_topic_ids()** (3 connections) — `scripts/publish_if_complete.py`
-- **Build in-cluster, then deploy — with the SAME tag passed to both. `TAG`…** (1 connections) — `scripts/publish_if_complete.py`
-- **Publish when a certification becomes complete. Part of the pass, not a…** (1 connections) — `scripts/publish_if_complete.py`
-- **(complete, why not). Everything the certification declares must be there.…** (1 connections) — `scripts/publish_if_complete.py`
+- **HelmSecretTests** (6 connections) — `tests/test_helm_secret_required.py`
+- **render()** (6 connections) — `tests/test_helm_secret_required.py`
+- **.test_a_real_secret_renders()** (2 connections) — `tests/test_helm_secret_required.py`
+- **.test_default_values_do_not_render()** (2 connections) — `tests/test_helm_secret_required.py`
+- **.test_digits_only_value_gets_the_intended_message()** (2 connections) — `tests/test_helm_secret_required.py`
+- **.test_placeholders_and_short_values_do_not_render()** (2 connections) — `tests/test_helm_secret_required.py`
+- **skipIf** (1 connections)
 
 ## Relationships
 
-- [Community 43](Community_43.md) (4 shared connections)
-- [Community 70](Community_70.md) (3 shared connections)
-- [Community 19](Community_19.md) (2 shared connections)
-- [Community 63](Community_63.md) (2 shared connections)
-- [Community 89](Community_89.md) (2 shared connections)
-- [Community 144](Community_144.md) (2 shared connections)
-- [Community 54](Community_54.md) (2 shared connections)
-- [Community 88](Community_88.md) (1 shared connections)
-- [Community 102](Community_102.md) (1 shared connections)
-- [Community 158](Community_158.md) (1 shared connections)
+- [Community 144](Community_144.md) (3 shared connections)
 
 ## Source Files
 
-- `scripts/publish_if_complete.py`
+- `tests/test_helm_secret_required.py`
 
 ## Audit Trail
 
-- EXTRACTED: 36 (100%)
+- EXTRACTED: 12 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

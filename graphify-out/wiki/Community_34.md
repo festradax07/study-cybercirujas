@@ -1,6 +1,6 @@
 # Community 34
 
-> 62 nodes · cohesion 0.05
+> 65 nodes · cohesion 0.05
 
 ## Key Concepts
 
@@ -22,33 +22,34 @@
 - **fetch()** (4 connections) — `scripts/check_groundedness.py`
 - **file_sha()** (4 connections) — `scripts/check_groundedness.py`
 - **write_quality()** (4 connections) — `scripts/check_groundedness.py`
+- **new_lab()** (4 connections) — `tests/lab/conftest.py`
 - **mirror()** (4 connections) — `tests/lab/test_killercoda_publish.py`
 - **publish()** (4 connections) — `tests/lab/test_killercoda_publish.py`
 - **test_publish_adds_keeps_what_was_not_reproven_and_is_idempotent()** (4 connections) — `tests/lab/test_killercoda_publish.py`
 - **best_windows()** (3 connections) — `scripts/check_groundedness.py`
 - **changed()** (3 connections) — `scripts/check_groundedness.py`
 - **download()** (3 connections) — `scripts/check_groundedness.py`
-- **guardian()** (3 connections) — `scripts/check_groundedness.py`
-- *... and 37 more nodes in this community*
+- *... and 40 more nodes in this community*
 
 ## Relationships
 
+- [Community 144](Community_144.md) (7 shared connections)
 - [Community 43](Community_43.md) (6 shared connections)
-- [Community 144](Community_144.md) (5 shared connections)
-- [Community 1](Community_1.md) (2 shared connections)
+- [Community 249](Community_249.md) (2 shared connections)
 - [Community 10](Community_10.md) (2 shared connections)
-- [Community 56](Community_56.md) (2 shared connections)
-- [Community 89](Community_89.md) (2 shared connections)
-- [Community 249](Community_249.md) (1 shared connections)
+- [Community 259](Community_259.md) (2 shared connections)
 - [Community 69](Community_69.md) (1 shared connections)
+- [Community 1](Community_1.md) (1 shared connections)
+- [Community 56](Community_56.md) (1 shared connections)
 - [Community 12](Community_12.md) (1 shared connections)
+- [Community 105](Community_105.md) (1 shared connections)
 - [Community 74](Community_74.md) (1 shared connections)
-- [Community 70](Community_70.md) (1 shared connections)
-- [Community 46](Community_46.md) (1 shared connections)
+- [Community 89](Community_89.md) (1 shared connections)
 
 ## Source Files
 
 - `scripts/check_groundedness.py`
+- `tests/lab/conftest.py`
 - `tests/lab/test_kc_meta.py`
 - `tests/lab/test_killercoda_publish.py`
 - `tests/lab/test_runner_guard.py`
@@ -56,8 +57,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 131 (98%)
-- INFERRED: 2 (2%)
+- EXTRACTED: 134 (98%)
+- INFERRED: 3 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

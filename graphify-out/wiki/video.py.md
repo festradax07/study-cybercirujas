@@ -1,16 +1,19 @@
 # video.py
 
-> 48 nodes · cohesion 0.10
+> 59 nodes · cohesion 0.08
 
 ## Key Concepts
 
 - **video.py** (49 connections) — `teach/core/video.py`
 - **Path** (15 connections)
+- **root()** (14 connections) — `teach/core/catalog.py`
 - **generate_cert_script()** (12 connections) — `teach/core/video.py`
 - **VideoError** (10 connections) — `teach/core/video.py`
+- **load_models()** (10 connections) — `teach/core/catalog.py`
 - **_render_from_script()** (10 connections) — `teach/core/video.py`
 - **_base_slide()** (9 connections) — `teach/core/video.py`
 - **generate_script()** (9 connections) — `teach/core/video.py`
+- **save_models()** (8 connections) — `teach/core/catalog.py`
 - **_font()** (8 connections) — `teach/core/video.py`
 - **_fonts_for()** (8 connections) — `teach/core/video.py`
 - **_render_slide()** (8 connections) — `teach/core/video.py`
@@ -19,44 +22,42 @@
 - **_slide_path()** (7 connections) — `teach/core/video.py`
 - **_slide_title()** (7 connections) — `teach/core/video.py`
 - **_wrap()** (7 connections) — `teach/core/video.py`
+- **models_path()** (6 connections) — `teach/core/catalog.py`
 - **_ask_scenes()** (6 connections) — `teach/core/video.py`
+- **catalog_path()** (5 connections) — `teach/core/catalog.py`
 - **_cert_domains()** (5 connections) — `teach/core/video.py`
 - **cert_media_dir()** (5 connections) — `teach/core/video.py`
 - **media_dir()** (5 connections) — `teach/core/video.py`
 - **_mux_scene()** (5 connections) — `teach/core/video.py`
-- **_synthesize()** (5 connections) — `teach/core/video.py`
-- **_working_encoder()** (5 connections) — `teach/core/video.py`
-- **Video — Technical Debt** (5 connections) — `docs/BACKLOG.md`
-- **2026-07-17** (5 connections) — `docs/HISTORY.md`
-- **_ensure_voice()** (4 connections) — `teach/core/video.py`
-- *... and 23 more nodes in this community*
+- *... and 34 more nodes in this community*
 
 ## Relationships
 
-- [Community 275](Community_275.md) (7 shared connections)
-- [Community 0](Community_0.md) (5 shared connections)
+- [Community 43](Community_43.md) (11 shared connections)
+- [Community 74](Community_74.md) (6 shared connections)
+- [Community 0](Community_0.md) (6 shared connections)
 - [Community 7](Community_7.md) (4 shared connections)
-- [Community 43](Community_43.md) (4 shared connections)
+- [Community 54](Community_54.md) (3 shared connections)
+- [Community 10](Community_10.md) (3 shared connections)
+- [Community 3](Community_3.md) (2 shared connections)
+- [Community 37](Community_37.md) (2 shared connections)
+- [Community 167](Community_167.md) (2 shared connections)
+- [Community 69](Community_69.md) (2 shared connections)
 - [Community 144](Community_144.md) (2 shared connections)
-- [Community 69](Community_69.md) (1 shared connections)
-- [Community 75](Community_75.md) (1 shared connections)
-- [Community 46](Community_46.md) (1 shared connections)
-- [Community 74](Community_74.md) (1 shared connections)
-- [Community 54](Community_54.md) (1 shared connections)
-- [Community 63](Community_63.md) (1 shared connections)
-- [Community 19](Community_19.md) (1 shared connections)
+- [Community 215](Community_215.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/AGENTS_SYNC.md`
 - `docs/BACKLOG.md`
 - `docs/HISTORY.md`
+- `teach/core/catalog.py`
 - `teach/core/video.py`
+- `tests/test_model_probe.py`
 
 ## Audit Trail
 
-- EXTRACTED: 143 (94%)
-- INFERRED: 9 (6%)
+- EXTRACTED: 181 (95%)
+- INFERRED: 9 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

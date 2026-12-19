@@ -1,34 +1,29 @@
 # Community 271
 
-> 10 nodes · cohesion 0.20
+> 4 nodes · cohesion 0.50
 
 ## Key Concepts
 
-- **Using it, in detail** (7 connections) — `docs/USING.md`
-- **Study offline, sovereign** (4 connections) — `docs/USING.md`
-- **Command line** (2 connections) — `docs/USING.md`
-- **Practice: break-and-fix labs** (2 connections) — `docs/USING.md`
-- **Ask questions about the material with a local model (RAG)** (1 connections) — `docs/USING.md`
-- **REST API** (1 connections) — `docs/USING.md`
-- **The study bot on the site (not sovereign — your own key)** (1 connections) — `docs/USING.md`
-- **Use it from your own AI agent (MCP)** (1 connections) — `docs/USING.md`
-- **Use it in 2 minutes** (1 connections) — `docs/USING.md`
-- **What you get** (1 connections) — `docs/USING.md`
+- **upgrade_specs()** (6 connections) — `scripts/check_pr.py`
+- **base_texts()** (5 connections) — `scripts/check_pr.py`
+- **{path: its text at `base`} (None when it did not exist), in one `git cat-file…** (1 connections) — `scripts/check_pr.py`
+- **{milestone: {cert: {"version", "url"}}} of every docs/upgrades/*.yaml spec ON…** (1 connections) — `scripts/check_pr.py`
 
 ## Relationships
 
-- [Community 279](Community_279.md) (1 shared connections)
-- [Community 217](Community_217.md) (1 shared connections)
-- [Community 110](Community_110.md) (1 shared connections)
+- [Community 144](Community_144.md) (2 shared connections)
+- [Community 32](Community_32.md) (2 shared connections)
+- [Community 62](Community_62.md) (2 shared connections)
+- [Community 54](Community_54.md) (1 shared connections)
 
 ## Source Files
 
-- `docs/USING.md`
+- `scripts/check_pr.py`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (83%)
-- INFERRED: 2 (17%)
+- EXTRACTED: 10 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

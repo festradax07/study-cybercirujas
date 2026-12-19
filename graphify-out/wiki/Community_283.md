@@ -1,29 +1,28 @@
 # Community 283
 
-> 6 nodes · cohesion 0.33
+> 3 nodes · cohesion 0.67
 
 ## Key Concepts
 
-- **Pull requests** (7 connections) — `CONTRIBUTING.md`
-- **Agents** (1 connections) — `CONTRIBUTING.md`
-- **How big is my change?** (1 connections) — `CONTRIBUTING.md`
-- **Labels** (1 connections) — `CONTRIBUTING.md`
-- **Size and scope** (1 connections) — `CONTRIBUTING.md`
-- **Triage and response times** (1 connections) — `CONTRIBUTING.md`
+- **disclosure()** (4 connections) — `scripts/check_pr.py`
+- **Contributing** (2 connections) — `docs/FAQ.md`
+- **The AI disclosure, on every PR: `Author: human|ai`, and for ai the tool and the…** (1 connections) — `scripts/check_pr.py`
 
 ## Relationships
 
-- [Community 48](Community_48.md) (1 shared connections)
-- [Community 146](Community_146.md) (1 shared connections)
+- [Community 32](Community_32.md) (1 shared connections)
+- [Community 62](Community_62.md) (1 shared connections)
+- [Community 156](Community_156.md) (1 shared connections)
 
 ## Source Files
 
-- `CONTRIBUTING.md`
+- `docs/FAQ.md`
+- `scripts/check_pr.py`
 
 ## Audit Trail
 
-- EXTRACTED: 7 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 4 (80%)
+- INFERRED: 1 (20%)
 - AMBIGUOUS: 0 (0%)
 
 ---

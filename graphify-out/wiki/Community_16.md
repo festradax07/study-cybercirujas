@@ -11,8 +11,8 @@
 - **Queue — Claude to Antigravity, 2026-08-06 (evening)** (4 connections) — `docs/AGENTS_SYNC.md`
 - **Start here: how to do a day's work in this repo** (4 connections) — `docs/AGENTS_SYNC.md`
 - **The rules in detail, and what each one cost when it was broken** (4 connections) — `docs/AGENTS_SYNC.md`
+- **From claude — 2026-08-19: video renders failed 136 times overnight; root cause and fix** (2 connections) — `docs/AGENTS_SYNC.md`
 - **Open — worth someone's time** (2 connections) — `docs/AGENTS_SYNC.md`
-- **What changed in the machinery this session, and why you should not undo it** (2 connections) — `docs/AGENTS_SYNC.md`
 - **Changed, do not redo** (1 connections) — `docs/AGENTS_SYNC.md`
 - **Checks that cost no quota — run them, they are free** (1 connections) — `docs/AGENTS_SYNC.md`
 - **Decisions left to the owner, not to us** (1 connections) — `docs/AGENTS_SYNC.md`
@@ -35,10 +35,10 @@
 
 - [Community 110](Community_110.md) (1 shared connections)
 - [Community 297](Community_297.md) (1 shared connections)
-- [video.py](video.py.md) (1 shared connections)
 - [Community 303](Community_303.md) (1 shared connections)
+- [Community 158](Community_158.md) (1 shared connections)
+- [video.py](video.py.md) (1 shared connections)
 - [Community 217](Community_217.md) (1 shared connections)
-- [Community 61](Community_61.md) (1 shared connections)
 
 ## Source Files
 
